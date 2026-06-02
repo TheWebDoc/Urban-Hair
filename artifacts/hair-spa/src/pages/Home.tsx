@@ -51,15 +51,15 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-border">
             <div className="flex flex-col items-center gap-3 px-4 pt-4 md:pt-0">
               <Sparkles className="w-8 h-8 text-primary" strokeWidth={1.5} />
-              <h3 className="font-serif text-lg">Curly Hair Specialist</h3>
+              <h3 className="font-serif text-lg font-bold">Curly Hair Specialist</h3>
             </div>
             <div className="flex flex-col items-center gap-3 px-4 pt-4 md:pt-0">
               <Lock className="w-8 h-8 text-primary" strokeWidth={1.5} />
-              <h3 className="font-serif text-lg">Private Room Available for Women with Hijabs</h3>
+              <h3 className="font-serif text-lg font-bold">Private Room Available for Women with Hijabs</h3>
             </div>
             <div className="flex flex-col items-center gap-3 px-4 pt-4 md:pt-0">
               <Leaf className="w-8 h-8 text-primary" strokeWidth={1.5} />
-              <h3 className="font-serif text-lg">Vegan Colour Line — A Healthy Choice</h3>
+              <h3 className="font-serif text-lg font-bold">Vegan Colour Line — A Healthy Choice</h3>
             </div>
           </div>
         </div>
