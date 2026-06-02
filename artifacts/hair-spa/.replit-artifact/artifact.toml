@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Urban Hair Cabbagetown"
+version = "1.0.0"
+id = "artifacts/hair-spa"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19551
+
+[services.development]
+run = "pnpm --filter @workspace/hair-spa run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/hair-spa", "run", "build" ]
+publicDir = "artifacts/hair-spa/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19551"
+BASE_PATH = "/"

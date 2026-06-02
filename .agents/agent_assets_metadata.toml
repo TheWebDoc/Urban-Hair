@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "njsxDYSxfGPX0Za53jm26"
+uri = "file://artifacts/hair-spa/src/assets/images/hero.png"
+type = "image"
+title = "Hair spa interior"
+
+[[generated]]
+id = "kEhtF8m0cO312a3BG2B24"
+uri = "file://artifacts/hair-spa/src/assets/images/products.png"
+type = "image"
+title = "Organic hair products"
+
+[[generated]]
+id = "nPIMYe8tg_fv1RbDW3M0T"
+uri = "file://artifacts/hair-spa/src/assets/images/tools.png"
+type = "image"
+title = "Hair styling tools"
+
+[[generated]]
+id = "Vf4z96EUZxI4o450Pk3nQ"
+uri = "file://artifacts/hair-spa/src/assets/images/texture.png"
+type = "image"
+title = "Sunlit hair texture"
