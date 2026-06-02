@@ -24,3 +24,39 @@ id = "Vf4z96EUZxI4o450Pk3nQ"
 uri = "file://artifacts/hair-spa/src/assets/images/texture.png"
 type = "image"
 title = "Sunlit hair texture"
+
+[[generated]]
+id = "unjFKGNfQ_Xeg0cZtzGKQ"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-curls.png"
+type = "image"
+title = "natural curls salon"
+
+[[generated]]
+id = "Z4TO7sqj8cK7bw_igxeG3"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-balayage.png"
+type = "image"
+title = "balayage highlights"
+
+[[generated]]
+id = "AiyhZlKOaUAYHG349eQgz"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-bob.png"
+type = "image"
+title = "sleek bob haircut"
+
+[[generated]]
+id = "NhY4EZjDp0F26AvDBB7tg"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-waves.png"
+type = "image"
+title = "beachy waves"
+
+[[generated]]
+id = "-M7RquMDN87J65MB0BAQ3"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-blowout.png"
+type = "image"
+title = "blowout straight hair"
+
+[[generated]]
+id = "_X9m_w5YatmeOYAtnWoXE"
+uri = "file://artifacts/hair-spa/src/assets/images/cut-color.png"
+type = "image"
+title = "bold color hair"

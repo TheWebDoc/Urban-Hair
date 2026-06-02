@@ -1,6 +1,12 @@
 import { ArrowRight, Leaf, Lock, Sparkles, Scissors, Flower2, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import heroImg from "@/assets/images/hero.png";
+import curlsImg from "@/assets/images/cut-curls.png";
+import balayageImg from "@/assets/images/cut-balayage.png";
+import bobImg from "@/assets/images/cut-bob.png";
+import wavesImg from "@/assets/images/cut-waves.png";
+import blowoutImg from "@/assets/images/cut-blowout.png";
+import colorImg from "@/assets/images/cut-color.png";
 
 export default function Home() {
   return (
@@ -97,6 +103,48 @@ export default function Home() {
                 <ArrowRight className="w-4 h-4 text-primary transform group-hover:translate-x-1 transition-transform" />
               </div>
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Photo Gallery */}
+      <section className="py-24 bg-white">
+        <div className="container mx-auto px-6 max-w-6xl">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl md:text-4xl font-serif">Our Work</h2>
+            <div className="w-12 h-0.5 bg-primary mx-auto mt-6"></div>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={curlsImg} alt="Natural curls" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Natural Curls</span>
+            </div>
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={balayageImg} alt="Balayage highlights" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Balayage</span>
+            </div>
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={bobImg} alt="Sleek bob haircut" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Bob Cut</span>
+            </div>
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={wavesImg} alt="Beachy waves" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Waves & Texture</span>
+            </div>
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={blowoutImg} alt="Blowout styling" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Blowout</span>
+            </div>
+            <div className="relative overflow-hidden group aspect-[4/3]">
+              <img src={colorImg} alt="Bold hair color" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
+              <span className="absolute bottom-0 left-0 right-0 bg-black/50 text-white text-xs uppercase tracking-widest py-2 px-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300">Bold Colour</span>
+            </div>
           </div>
         </div>
       </section>
