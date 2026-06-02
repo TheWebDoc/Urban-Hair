@@ -12,14 +12,14 @@ export function Footer() {
           </p>
           <div className="flex gap-4">
             <a 
-              href="https://instagram.com/urban_hair.ca" 
+              href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" 
               target="_blank" 
               rel="noreferrer"
               className="text-foreground hover:text-primary transition-colors flex items-center gap-2 text-sm"
               data-testid="footer-instagram"
             >
               <Instagram className="h-5 w-5" />
-              <span>@urban_hair.ca</span>
+              <span>@urban_hair_cabbagetown_toronto</span>
             </a>
           </div>
         </div>

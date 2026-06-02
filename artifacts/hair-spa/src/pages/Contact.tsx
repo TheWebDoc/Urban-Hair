@@ -52,8 +52,8 @@ export default function Contact() {
                 <Instagram className="w-5 h-5 text-primary shrink-0 mt-1" />
                 <div>
                   <h3 className="font-medium text-foreground mb-2">Instagram</h3>
-                  <a href="https://instagram.com/urban_hair.ca" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
-                    @urban_hair.ca
+                  <a href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                    @urban_hair_cabbagetown_toronto
                   </a>
                 </div>
               </div>
