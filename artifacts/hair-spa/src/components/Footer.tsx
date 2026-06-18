@@ -1,53 +1,69 @@
-import { Instagram } from "lucide-react";
+import { Instagram, MapPin, Phone, Mail } from "lucide-react";
 import { Link } from "wouter";
 
 export function Footer() {
   return (
-    <footer className="bg-white border-t border-border py-12 text-foreground mt-auto">
-      <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12">
-        <div>
-          <h3 className="font-serif text-xl mb-4 uppercase tracking-wider">Urban Hair Cabbagetown</h3>
-          <p className="text-muted-foreground max-w-sm text-sm leading-relaxed mb-6">
-            A private boutique studio nestled in the heart of Toronto's historic Cabbagetown neighbourhood, specializing in all hair textures.
+    <footer className="bg-primary text-primary-foreground py-16 md:py-24 mt-auto relative overflow-hidden">
+      {/* Subtle background decoration */}
+      <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+      
+      <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-16 relative z-10">
+        
+        <div className="md:col-span-5">
+          <h3 className="font-serif text-3xl mb-6 tracking-wide text-primary-foreground">Urban Hair Cabbagetown</h3>
+          <p className="text-primary-foreground/70 max-w-sm text-base leading-relaxed mb-8 font-sans font-light">
+            A private boutique sanctuary in Toronto's historic Cabbagetown. "House of All Textures" offering personalized, organic care in an intimate setting.
           </p>
           <div className="flex gap-4">
             <a 
               href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" 
               target="_blank" 
               rel="noreferrer"
-              className="text-foreground hover:text-primary transition-colors flex items-center gap-2 text-sm"
+              className="w-10 h-10 rounded-full border border-primary-foreground/20 flex items-center justify-center text-primary-foreground hover:bg-accent hover:border-accent hover:text-white transition-all duration-300"
               data-testid="footer-instagram"
             >
-              <Instagram className="h-5 w-5" />
-              <span>@urban_hair_cabbagetown_toronto</span>
+              <Instagram className="h-4 w-4" />
             </a>
           </div>
         </div>
         
-        <div>
-          <h3 className="font-sans font-semibold text-sm mb-4 uppercase tracking-widest text-muted-foreground">Quick Links</h3>
-          <ul className="space-y-3 text-sm">
-            <li><Link href="/" className="hover:text-primary transition-colors">Home</Link></li>
-            <li><Link href="/services" className="hover:text-primary transition-colors">Services</Link></li>
-            <li><Link href="/about" className="hover:text-primary transition-colors">About Studio</Link></li>
-            <li><Link href="/contact" className="hover:text-primary transition-colors">Contact & Hours</Link></li>
-            <li><Link href="/booking" className="hover:text-primary transition-colors">Book Online</Link></li>
+        <div className="md:col-span-3">
+          <h3 className="font-sans font-semibold text-xs mb-6 uppercase tracking-[0.2em] text-accent">Studio</h3>
+          <ul className="space-y-4 text-sm font-light text-primary-foreground/80">
+            <li><Link href="/" className="hover:text-accent transition-colors flex items-center gap-2"><span className="w-1 h-1 bg-accent rounded-full opacity-0 -ml-3 transition-all"></span>Home</Link></li>
+            <li><Link href="/services" className="hover:text-accent transition-colors flex items-center gap-2"><span className="w-1 h-1 bg-accent rounded-full opacity-0 -ml-3 transition-all"></span>Services Menu</Link></li>
+            <li><Link href="/about" className="hover:text-accent transition-colors flex items-center gap-2"><span className="w-1 h-1 bg-accent rounded-full opacity-0 -ml-3 transition-all"></span>Our Story</Link></li>
+            <li><Link href="/contact" className="hover:text-accent transition-colors flex items-center gap-2"><span className="w-1 h-1 bg-accent rounded-full opacity-0 -ml-3 transition-all"></span>Contact & Hours</Link></li>
+            <li><Link href="/booking" className="hover:text-accent transition-colors flex items-center gap-2"><span className="w-1 h-1 bg-accent rounded-full opacity-0 -ml-3 transition-all"></span>Book Appointment</Link></li>
           </ul>
         </div>
         
-        <div>
-          <h3 className="font-sans font-semibold text-sm mb-4 uppercase tracking-widest text-muted-foreground">Visit Us</h3>
-          <address className="not-italic text-sm text-foreground space-y-2">
-            <p>200A Carlton St</p>
-            <p>Toronto, ON M5A 2L1</p>
-            <p className="pt-2">Text: 647-995-5467</p>
-            <p>Email: urbanhairto@gmail.com</p>
+        <div className="md:col-span-4">
+          <h3 className="font-sans font-semibold text-xs mb-6 uppercase tracking-[0.2em] text-accent">Connect</h3>
+          <address className="not-italic text-sm text-primary-foreground/80 space-y-4 font-light">
+            <div className="flex items-start gap-3">
+              <MapPin className="w-4 h-4 text-accent shrink-0 mt-1" />
+              <p>200A Carlton St<br />Toronto, ON M5A 2L1</p>
+            </div>
+            <div className="flex items-center gap-3">
+              <Phone className="w-4 h-4 text-accent shrink-0" />
+              <p>Text/Call: 647-995-5467</p>
+            </div>
+            <div className="flex items-center gap-3">
+              <Mail className="w-4 h-4 text-accent shrink-0" />
+              <p>urbanhairto@gmail.com</p>
+            </div>
           </address>
         </div>
       </div>
       
-      <div className="container mx-auto px-6 mt-12 pt-8 border-t border-border/50 text-center text-xs text-muted-foreground">
+      <div className="container mx-auto px-6 mt-16 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-light tracking-wide text-primary-foreground/50 relative z-10">
         <p>&copy; {new Date().getFullYear()} Urban Hair Cabbagetown. All rights reserved.</p>
+        <div className="flex items-center gap-4">
+          <span>House of All Textures</span>
+          <span className="w-1 h-1 bg-accent rounded-full"></span>
+          <span>Vegan & Organic</span>
+        </div>
       </div>
     </footer>
   );

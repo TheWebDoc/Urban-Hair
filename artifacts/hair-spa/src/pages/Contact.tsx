@@ -1,101 +1,118 @@
 import { Link } from "wouter";
-import { Instagram, MapPin, Phone, Mail } from "lucide-react";
+import { Instagram, MapPin, Phone, Mail, Clock } from "lucide-react";
 
 export default function Contact() {
   return (
-    <div className="flex flex-col w-full animate-in fade-in duration-700 bg-white">
-      <section className="pt-24 pb-16 px-6 text-center border-b border-border">
-        <h1 className="text-4xl md:text-5xl font-serif mb-6 text-foreground">Contact & Hours</h1>
-        <div className="w-12 h-0.5 bg-primary mx-auto"></div>
+    <div className="flex flex-col w-full bg-background animate-in fade-in duration-700 pt-20">
+      
+      {/* Header */}
+      <section className="pt-20 pb-16 px-6 text-center bg-primary text-primary-foreground relative overflow-hidden">
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
+        <div className="relative z-10">
+          <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Visit The Studio</h2>
+          <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Contact & Hours</h1>
+          <div className="w-16 h-px bg-accent mx-auto"></div>
+        </div>
       </section>
 
       <section className="py-24 px-6">
-        <div className="container mx-auto max-w-5xl grid md:grid-cols-2 gap-16">
+        <div className="container mx-auto max-w-6xl grid md:grid-cols-2 gap-16 lg:gap-24">
           
           {/* Contact Details */}
           <div>
-            <h2 className="text-2xl font-serif mb-10 text-foreground uppercase tracking-wider">Get in Touch</h2>
+            <h2 className="text-3xl font-serif mb-10 text-primary">Get in Touch</h2>
             
-            <div className="space-y-8">
-              <div className="flex gap-4">
-                <MapPin className="w-5 h-5 text-primary shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-medium text-foreground mb-2">Address</h3>
-                  <p className="text-muted-foreground leading-relaxed">
+            <div className="space-y-10">
+              <div className="flex gap-6 group">
+                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
+                  <MapPin className="w-5 h-5 text-accent" />
+                </div>
+                <div className="pt-2">
+                  <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-2">Location</h3>
+                  <p className="text-primary text-lg font-light leading-relaxed">
                     200A Carlton St<br />
-                    Toronto ON M5A 2L1
+                    Toronto, ON M5A 2L1
                   </p>
                 </div>
               </div>
 
-              <div className="flex gap-4">
-                <Phone className="w-5 h-5 text-primary shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-medium text-foreground mb-2">Phone</h3>
-                  <p className="text-muted-foreground mb-1">
-                    Cell: 647-995-5467 <span className="inline-block ml-2 text-xs bg-secondary px-2 py-0.5 text-foreground font-medium rounded-sm">Preferred for bookings</span>
+              <div className="flex gap-6 group">
+                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
+                  <Phone className="w-5 h-5 text-accent" />
+                </div>
+                <div className="pt-2">
+                  <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-2">Phone / Text</h3>
+                  <p className="text-primary text-lg font-light mb-1">
+                    Cell: 647-995-5467
                   </p>
-                  <p className="text-muted-foreground">Work: 647-438-8115</p>
+                  <span className="inline-block mb-3 text-xs bg-accent/10 text-accent px-3 py-1 font-semibold uppercase tracking-wider">Preferred for bookings</span>
+                  <p className="text-primary text-lg font-light">Work: 647-438-8115</p>
                 </div>
               </div>
 
-              <div className="flex gap-4">
-                <Mail className="w-5 h-5 text-primary shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-medium text-foreground mb-2">Email</h3>
-                  <p className="text-muted-foreground mb-1">urbanhairto@gmail.com</p>
-                  <p className="text-muted-foreground">hairspa77@gmail.com</p>
+              <div className="flex gap-6 group">
+                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
+                  <Mail className="w-5 h-5 text-accent" />
+                </div>
+                <div className="pt-2">
+                  <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-2">Email</h3>
+                  <p className="text-primary text-lg font-light mb-1">urbanhairto@gmail.com</p>
+                  <p className="text-primary text-lg font-light">hairspa77@gmail.com</p>
                 </div>
               </div>
 
-              <div className="flex gap-4">
-                <Instagram className="w-5 h-5 text-primary shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-medium text-foreground mb-2">Instagram</h3>
-                  <a href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <div className="flex gap-6 group">
+                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
+                  <Instagram className="w-5 h-5 text-accent" />
+                </div>
+                <div className="pt-2">
+                  <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-2">Instagram</h3>
+                  <a href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" target="_blank" rel="noreferrer" className="text-primary text-lg font-light hover:text-accent transition-colors border-b border-transparent hover:border-accent">
                     @urban_hair_cabbagetown_toronto
                   </a>
                 </div>
               </div>
             </div>
-
-            <div className="mt-12 p-6 border border-border bg-secondary/30">
-              <p className="text-sm font-medium leading-relaxed">
-                For bookings, please <Link href="/booking" className="text-primary hover:underline">book online</Link> or text 647-995-5467 with your request.
-              </p>
-            </div>
           </div>
 
-          {/* Hours */}
+          {/* Hours & Map Area */}
           <div>
-            <h2 className="text-2xl font-serif mb-10 text-foreground uppercase tracking-wider">Studio Hours</h2>
-            
-            <div className="bg-secondary/20 border border-border p-8">
+            <div className="bg-secondary/40 p-10 md:p-12 border border-border relative">
+              <div className="absolute top-0 left-0 w-2 h-full bg-primary"></div>
+              
+              <div className="flex items-center gap-3 mb-8">
+                <Clock className="w-6 h-6 text-accent" />
+                <h2 className="text-3xl font-serif text-primary">Studio Hours</h2>
+              </div>
+              
               <div className="space-y-4">
                 {[
-                  { day: "Monday", hours: "Closed" },
-                  { day: "Tuesday", hours: "10:00 AM – 6:00 PM" },
-                  { day: "Wednesday", hours: "By Appointment Only" },
-                  { day: "Thursday", hours: "10:00 AM – 6:00 PM" },
-                  { day: "Friday", hours: "10:00 AM – 6:00 PM" },
-                  { day: "Saturday", hours: "10:00 AM – 6:00 PM" },
-                  { day: "Sunday", hours: "11:00 AM – 3:00 PM" },
+                  { day: "Monday", hours: "Closed", highlight: false },
+                  { day: "Tuesday", hours: "10:00 AM – 6:00 PM", highlight: false },
+                  { day: "Wednesday", hours: "By Appointment Only", highlight: true },
+                  { day: "Thursday", hours: "10:00 AM – 6:00 PM", highlight: false },
+                  { day: "Friday", hours: "10:00 AM – 6:00 PM", highlight: false },
+                  { day: "Saturday", hours: "10:00 AM – 6:00 PM", highlight: false },
+                  { day: "Sunday", hours: "11:00 AM – 3:00 PM", highlight: false },
                 ].map((schedule, i) => (
-                  <div key={i} className="flex justify-between items-center py-3 border-b border-border/60 last:border-0 last:pb-0">
-                    <span className="font-medium text-foreground">{schedule.day}</span>
-                    <span className="text-muted-foreground text-sm font-serif">{schedule.hours}</span>
+                  <div key={i} className="flex justify-between items-baseline py-3 border-b border-border/60 last:border-0 last:pb-0">
+                    <span className="font-sans font-medium text-primary uppercase text-sm tracking-wider">{schedule.day}</span>
+                    <span className={`font-serif text-lg text-right ${schedule.highlight ? 'text-accent italic' : 'text-primary/70'}`}>
+                      {schedule.hours}
+                    </span>
                   </div>
                 ))}
               </div>
-            </div>
-
-            <div className="mt-10">
-              <Link
-                href="/booking"
-                className="block w-full text-center bg-primary text-primary-foreground px-8 py-4 rounded-none font-medium hover:bg-primary/90 transition-colors uppercase tracking-widest text-sm"
-              >
-                Book Online
-              </Link>
+              
+              <div className="mt-12 pt-8 border-t border-border">
+                <Link
+                  href="/booking"
+                  className="block w-full text-center bg-primary text-primary-foreground px-8 py-4 rounded-none font-semibold hover:bg-accent hover:text-white transition-colors uppercase tracking-[0.2em] text-sm shadow-md"
+                >
+                  Book Appointment
+                </Link>
+                <p className="text-center text-xs text-primary/50 mt-4 uppercase tracking-wider">or text 647-995-5467</p>
+              </div>
             </div>
           </div>
 

@@ -3,7 +3,6 @@ import { useEffect } from "react";
 
 export default function Services() {
   
-  // Handle hash scrolling on load
   useEffect(() => {
     if (window.location.hash === '#spa') {
       setTimeout(() => {
@@ -40,61 +39,80 @@ export default function Services() {
   ];
 
   return (
-    <div className="flex flex-col w-full animate-in fade-in duration-700 bg-white">
+    <div className="flex flex-col w-full bg-background animate-in fade-in duration-700 pt-20">
       {/* Header */}
-      <section className="pt-24 pb-16 px-6 text-center">
-        <h1 className="text-4xl md:text-5xl font-serif mb-6 text-foreground">Our Services</h1>
-        <div className="w-12 h-0.5 bg-primary mx-auto"></div>
+      <section className="pt-20 pb-16 px-6 text-center relative overflow-hidden bg-primary text-primary-foreground">
+        <div className="absolute inset-0 z-0 opacity-10 mix-blend-overlay pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 1px, transparent 1px)', backgroundSize: '24px 24px' }}></div>
+        <div className="relative z-10">
+          <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Curated Offerings</h2>
+          <h1 className="text-5xl md:text-6xl font-serif mb-6 text-white">Service Menu</h1>
+          <div className="w-16 h-px bg-accent mx-auto"></div>
+        </div>
       </section>
 
       {/* Hair Services */}
-      <section className="pb-24 px-6">
-        <div className="container mx-auto max-w-4xl">
-          <h2 className="text-2xl font-serif mb-10 text-center uppercase tracking-wider text-muted-foreground">Hair Services</h2>
+      <section className="py-24 px-6">
+        <div className="container mx-auto max-w-4xl relative">
           
-          <div className="grid md:grid-cols-2 gap-x-16 gap-y-4">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl font-serif text-primary">Hair Services & Artistry</h2>
+            <p className="text-primary/60 font-light mt-4 max-w-lg mx-auto">
+              Using exclusively vegan, organic-based color lines to preserve the integrity and health of your hair.
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 gap-x-16 gap-y-8">
             {hairServices.map((service, index) => (
-              <div key={index} className="flex justify-between items-end py-3 border-b border-border/60">
-                <div className="pr-4">
-                  <h4 className="font-medium text-foreground">{service.name}</h4>
-                  <p className="text-sm text-muted-foreground mt-1">{service.duration}</p>
+              <div key={index} className="flex justify-between items-baseline py-2 group">
+                <div className="flex-1 pr-4 relative">
+                  <div className="flex flex-col">
+                    <h4 className="font-serif text-lg text-primary leading-tight group-hover:text-accent transition-colors">{service.name}</h4>
+                    <p className="text-xs text-primary/50 uppercase tracking-widest mt-1 font-sans">{service.duration}</p>
+                  </div>
+                  <div className="hidden sm:block absolute bottom-1 right-2 left-auto w-full border-b border-dotted border-border/60 -z-10"></div>
                 </div>
-                <div className="font-serif text-foreground whitespace-nowrap text-right">
+                <div className="font-sans font-medium text-primary whitespace-nowrap text-right shrink-0">
                   {service.price}
                 </div>
               </div>
             ))}
           </div>
 
-          <p className="text-sm text-muted-foreground italic mt-12 text-center">
-            * Blowdry may be priced separately. Add a haircut to color services for $55.
-          </p>
+          <div className="mt-16 bg-secondary/50 p-6 rounded-sm border border-border/50">
+            <p className="text-sm text-primary/70 italic text-center font-light">
+              * Blowdry may be priced separately. Add a haircut to color services for $55.
+            </p>
+          </div>
         </div>
       </section>
 
-      <div className="w-full h-px bg-border max-w-4xl mx-auto"></div>
-
       {/* Spa Treatments */}
-      <section id="spa" className="py-24 px-6 bg-secondary/30 scroll-mt-20">
-        <div className="container mx-auto max-w-4xl text-center">
-          <h2 className="text-2xl font-serif mb-12 uppercase tracking-wider text-muted-foreground">Spa Treatments</h2>
+      <section id="spa" className="py-24 px-6 bg-primary text-primary-foreground relative scroll-mt-16">
+        <div className="container mx-auto max-w-3xl text-center relative z-10">
+          <h2 className="text-3xl font-serif mb-8 text-white">Spa Treatments</h2>
           
-          <div className="bg-white border border-border p-12 max-w-2xl mx-auto">
-            <p className="text-lg text-foreground/80 leading-relaxed font-light mb-6">
-              Spa treatment menu and pricing coming soon.
+          <div className="bg-background/5 border border-white/10 p-12 md:p-16 backdrop-blur-sm relative overflow-hidden">
+            <div className="absolute top-0 left-0 w-2 h-full bg-accent"></div>
+            <p className="text-xl text-primary-foreground/90 leading-relaxed font-light mb-8 font-serif italic">
+              "True beauty stems from the health of the scalp and the integrity of the hair."
             </p>
-            <p className="text-foreground">
-              Contact us for current availability and rates — call or text <strong className="font-medium">647-995-5467</strong>
+            <p className="text-primary-foreground/80 font-light mb-6">
+              Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies designed for ultimate hair health.
+            </p>
+            <p className="text-white text-lg font-serif">
+              Contact us for current availability and rates:<br />
+              <span className="text-accent tracking-widest mt-2 block font-sans text-sm font-semibold uppercase">Text 647-995-5467</span>
             </p>
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="py-20 px-6 bg-white text-center border-t border-border">
+      <section className="py-24 px-6 bg-background text-center flex flex-col items-center">
+        <h3 className="font-serif text-3xl text-primary mb-8">Ready for a transformation?</h3>
         <Link
           href="/booking"
-          className="inline-block bg-primary text-primary-foreground px-10 py-5 rounded-none font-medium hover:bg-primary/90 transition-colors uppercase tracking-widest text-sm"
+          className="inline-block bg-primary text-primary-foreground px-12 py-5 font-semibold hover:bg-accent hover:text-white transition-all duration-300 uppercase tracking-[0.2em] text-sm shadow-xl hover:shadow-2xl"
         >
           Book Your Appointment
         </Link>

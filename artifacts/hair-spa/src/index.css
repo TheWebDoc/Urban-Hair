@@ -42,25 +42,25 @@
 }
 
 :root {
-  --background: 0 0% 100%;
-  --foreground: 0 0% 8%;
-  --primary: 153 44% 42%;
-  --primary-foreground: 0 0% 100%;
-  --secondary: 0 0% 95%;
-  --secondary-foreground: 0 0% 8%;
-  --muted: 0 0% 96%;
-  --muted-foreground: 0 0% 45%;
-  --accent: 153 44% 42%;
+  --background: 40 33% 98%;
+  --foreground: 155 16% 12%;
+  --primary: 155 35% 20%;
+  --primary-foreground: 40 33% 98%;
+  --secondary: 155 15% 92%;
+  --secondary-foreground: 155 35% 20%;
+  --muted: 40 20% 90%;
+  --muted-foreground: 155 10% 40%;
+  --accent: 30 60% 50%;
   --accent-foreground: 0 0% 100%;
-  --border: 0 0% 88%;
-  --card: 0 0% 98%;
-  --card-foreground: 0 0% 8%;
-  --input: 0 0% 88%;
-  --ring: 153 44% 42%;
+  --border: 155 20% 85%;
+  --card: 0 0% 100%;
+  --card-foreground: 155 16% 12%;
+  --input: 155 20% 85%;
+  --ring: 30 60% 50%;
   --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 8%;
+  --popover-foreground: 155 16% 12%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'DM Sans', sans-serif;
   --app-font-serif: 'Cormorant Garamond', serif;
   --app-font-mono: monospace;
   --radius: 0.25rem;
@@ -75,5 +75,16 @@
   }
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif tracking-tight text-foreground;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

@@ -1,58 +1,90 @@
 import toolsImg from "@/assets/images/tools.png";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Leaf, Lock, Scissors } from "lucide-react";
 
 export default function About() {
   return (
-    <div className="flex flex-col w-full animate-in fade-in duration-700 bg-white">
-      <section className="py-24 px-6">
-        <div className="container mx-auto max-w-6xl grid lg:grid-cols-2 gap-16 items-start">
+    <div className="flex flex-col w-full bg-background animate-in fade-in duration-700 pt-20">
+      {/* Header */}
+      <section className="py-16 md:py-24 px-6">
+        <div className="container mx-auto max-w-6xl grid lg:grid-cols-12 gap-16 items-center">
           
-          <div className="order-2 lg:order-1 relative aspect-[4/5] w-full">
+          <div className="lg:col-span-6 relative">
+            <div className="absolute -inset-4 bg-secondary -z-10 transform -rotate-2 origin-bottom-right"></div>
             <img 
               src={toolsImg} 
-              alt="Styling tools" 
-              className="w-full h-full object-cover grayscale-[10%]"
+              alt="Salon styling tools" 
+              className="w-full aspect-[4/5] object-cover shadow-xl grayscale-[20%]"
             />
           </div>
 
-          <div className="order-1 lg:order-2 lg:pt-10">
-            <h1 className="text-4xl md:text-5xl font-serif mb-4 text-foreground">Urban Hair Cabbagetown</h1>
-            <p className="text-xl text-primary font-serif italic mb-10">House of All Textures</p>
+          <div className="lg:col-span-6">
+            <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Our Story</h2>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif mb-6 text-primary leading-tight">
+              Urban Hair Cabbagetown
+            </h1>
+            <p className="text-xl text-primary/60 font-serif italic mb-10">House of All Textures</p>
             
-            <div className="space-y-8 text-foreground/80 font-light leading-relaxed text-lg">
+            <div className="space-y-6 text-primary/80 font-light leading-relaxed text-lg mb-10">
               <p>
-                Welcome to Urban Hair Cabbagetown — a private boutique studio nestled in the heart of Toronto's historic Cabbagetown neighbourhood. I specialize in all hair textures, with a particular passion for curly hair. Every client is treated to personalized, one-on-one attention in a relaxed, intimate setting.
+                Welcome to Urban Hair Cabbagetown — a private, boutique studio nestled in the heart of Toronto's historic Cabbagetown neighbourhood. 
               </p>
-
-              <div className="p-6 border-l-2 border-primary bg-secondary/30 my-8 text-base">
-                <strong className="block text-foreground mb-2 font-medium">Private Room Available</strong>
-                We proudly offer a private room for women with Hijabs, ensuring a comfortable and respectful experience for all of our clients.
-              </div>
-
               <p>
-                We use an exclusively vegan colour line — a healthy, cruelty-free choice for your hair and the planet.
+                I specialize in all hair textures, with a particular passion and expertise for curly hair. Moving away from the crowded, noisy chain salon experience, my studio offers personalized, one-on-one attention in a deeply relaxed, intimate setting.
               </p>
             </div>
 
-            <div className="mt-16 pt-12 border-t border-border">
-              <h3 className="font-serif text-2xl mb-8">As Featured In</h3>
-              <div className="space-y-4">
-                <a href="https://clevercanadian.ca/top-hair-salons-toronto" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-4 border border-border hover:border-primary transition-colors">
-                  <span className="font-medium text-sm uppercase tracking-wide">Clever Canadian — Top Hair Salons Toronto</span>
-                  <ArrowRight className="w-4 h-4 text-primary transform group-hover:translate-x-1 transition-transform" />
-                </a>
-                <a href="https://www.thebesttoronto.com/best-hair-salons-toronto/" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-4 border border-border hover:border-primary transition-colors">
-                  <span className="font-medium text-sm uppercase tracking-wide">The Best Toronto — Best Hair Salons</span>
-                  <ArrowRight className="w-4 h-4 text-primary transform group-hover:translate-x-1 transition-transform" />
-                </a>
-                <a href="https://www.thebesttoronto.com/top-hair-colorists-toronto/" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-4 border border-border hover:border-primary transition-colors">
-                  <span className="font-medium text-sm uppercase tracking-wide">The Best Toronto — Top Hair Colorists</span>
-                  <ArrowRight className="w-4 h-4 text-primary transform group-hover:translate-x-1 transition-transform" />
-                </a>
+            <div className="grid sm:grid-cols-2 gap-8 pt-8 border-t border-border">
+              <div className="flex gap-4">
+                <Leaf className="w-6 h-6 text-accent shrink-0" strokeWidth={1.5} />
+                <div>
+                  <h4 className="font-serif text-lg text-primary mb-2">Vegan Colour</h4>
+                  <p className="text-sm font-light text-primary/70">We use an exclusively vegan, organic colour line. It’s a healthy, cruelty-free choice for your hair.</p>
+                </div>
+              </div>
+              <div className="flex gap-4">
+                <Lock className="w-6 h-6 text-accent shrink-0" strokeWidth={1.5} />
+                <div>
+                  <h4 className="font-serif text-lg text-primary mb-2">Private Room</h4>
+                  <p className="text-sm font-light text-primary/70">We proudly offer a fully private room for women with Hijabs, ensuring comfort and respect.</p>
+                </div>
               </div>
             </div>
           </div>
           
+        </div>
+      </section>
+
+      {/* Philosophy Banner */}
+      <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-background/5 rounded-full blur-2xl -translate-x-1/2 translate-y-1/2"></div>
+        
+        <div className="container mx-auto px-6 text-center max-w-4xl relative z-10">
+          <Scissors className="w-10 h-10 text-accent mx-auto mb-8 opacity-80" strokeWidth={1} />
+          <p className="font-serif text-2xl md:text-4xl leading-relaxed italic text-white/90">
+            "Your hair is your finest accessory. My goal is to nourish its natural texture, protect its health, and craft a shape that feels authentically you."
+          </p>
+        </div>
+      </section>
+
+      {/* Featured In */}
+      <section className="py-24 px-6 bg-secondary/50">
+        <div className="container mx-auto max-w-4xl text-center">
+          <h3 className="font-sans font-semibold text-sm uppercase tracking-[0.2em] text-accent mb-12">Press & Recognition</h3>
+          <div className="space-y-4 text-left">
+            <a href="https://clevercanadian.ca/top-hair-salons-toronto" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-6 bg-background border border-border hover:border-accent hover:shadow-md transition-all duration-300">
+              <span className="font-serif text-xl text-primary">Clever Canadian <span className="text-sm font-sans uppercase tracking-widest text-primary/50 ml-4 hidden sm:inline-block">Top Hair Salons Toronto</span></span>
+              <ArrowRight className="w-5 h-5 text-accent transform group-hover:translate-x-2 transition-transform" />
+            </a>
+            <a href="https://www.thebesttoronto.com/best-hair-salons-toronto/" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-6 bg-background border border-border hover:border-accent hover:shadow-md transition-all duration-300">
+              <span className="font-serif text-xl text-primary">The Best Toronto <span className="text-sm font-sans uppercase tracking-widest text-primary/50 ml-4 hidden sm:inline-block">Best Hair Salons</span></span>
+              <ArrowRight className="w-5 h-5 text-accent transform group-hover:translate-x-2 transition-transform" />
+            </a>
+            <a href="https://www.thebesttoronto.com/top-hair-colorists-toronto/" target="_blank" rel="noreferrer" className="group flex items-center justify-between p-6 bg-background border border-border hover:border-accent hover:shadow-md transition-all duration-300">
+              <span className="font-serif text-xl text-primary">The Best Toronto <span className="text-sm font-sans uppercase tracking-widest text-primary/50 ml-4 hidden sm:inline-block">Top Hair Colorists</span></span>
+              <ArrowRight className="w-5 h-5 text-accent transform group-hover:translate-x-2 transition-transform" />
+            </a>
+          </div>
         </div>
       </section>
     </div>
