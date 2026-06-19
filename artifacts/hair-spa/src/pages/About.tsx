@@ -1,4 +1,3 @@
-import salonImg from "@/assets/images/salon-styling.jpg";
 import rainbowImg from "@/assets/images/rainbow-hair.jpg";
 import { ArrowRight, Leaf, Lock, Scissors, MapPin } from "lucide-react";
 
@@ -60,21 +59,11 @@ export default function About() {
         <div className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-background/5 rounded-full blur-2xl -translate-x-1/2 translate-y-1/2"></div>
 
-        <div className="container mx-auto px-6 max-w-6xl grid lg:grid-cols-2 gap-12 lg:gap-16 items-center relative z-10">
-          <div className="relative">
-            <div className="absolute -inset-3 bg-accent/20 -z-10 transform rotate-2 origin-top-left"></div>
-            <img
-              src={salonImg}
-              alt="Stylist styling a client's hair at Urban Hair Cabbagetown"
-              className="w-full aspect-[4/5] object-cover shadow-2xl"
-            />
-          </div>
-          <div className="text-center lg:text-left">
-            <Scissors className="w-10 h-10 text-accent mb-8 opacity-80 mx-auto lg:mx-0" strokeWidth={1} />
-            <p className="font-serif text-2xl md:text-4xl leading-relaxed italic text-white/90">
-              "Your hair is your finest accessory. My goal is to nourish its natural texture, protect its health, and craft a shape that feels authentically you."
-            </p>
-          </div>
+        <div className="container mx-auto px-6 text-center max-w-4xl relative z-10">
+          <Scissors className="w-10 h-10 text-accent mx-auto mb-8 opacity-80" strokeWidth={1} />
+          <p className="font-serif text-2xl md:text-4xl leading-relaxed italic text-white/90">
+            "Your hair is your finest accessory. My goal is to nourish its natural texture, protect its health, and craft a shape that feels authentically you."
+          </p>
         </div>
       </section>
 
