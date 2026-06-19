@@ -97,8 +97,18 @@ export default function Services() {
               "True beauty stems from the health of the scalp and the integrity of the hair."
             </p>
             <p className="text-primary-foreground/80 font-light mb-6">
-              Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies — including Hair Botox — designed for ultimate hair health.
+              Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies — for your hair and beyond — designed for ultimate health, renewal, and relaxation.
             </p>
+            <div className="flex flex-wrap justify-center gap-3 mb-8">
+              {["Hair Botox", "Scalp Therapy", "Facials", "Deep Conditioning", "Wellness Rituals"].map((t) => (
+                <span
+                  key={t}
+                  className="text-xs uppercase tracking-[0.15em] font-medium text-primary-foreground/90 border border-white/20 rounded-full px-4 py-1.5"
+                >
+                  {t}
+                </span>
+              ))}
+            </div>
             <p className="text-white text-lg font-serif">
               Contact us for current availability and rates:<br />
               <span className="text-accent tracking-widest mt-2 block font-sans text-sm font-semibold uppercase">Text 647-995-5467</span>
