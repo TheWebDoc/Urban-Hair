@@ -12,8 +12,8 @@ export default function About() {
           <div className="lg:col-span-6 relative">
             <div className="absolute -inset-4 bg-secondary -z-10 transform -rotate-2 origin-bottom-right"></div>
             <img
-              src={salonImg}
-              alt="Stylist styling a client's hair at Urban Hair Cabbagetown"
+              src={rainbowImg}
+              alt="Vibrant rainbow colour work styled at Urban Hair Cabbagetown"
               className="w-full aspect-[4/5] object-cover shadow-xl"
             />
           </div>
@@ -64,8 +64,8 @@ export default function About() {
           <div className="relative">
             <div className="absolute -inset-3 bg-accent/20 -z-10 transform rotate-2 origin-top-left"></div>
             <img
-              src={rainbowImg}
-              alt="Vibrant rainbow colour work styled at Urban Hair Cabbagetown"
+              src={salonImg}
+              alt="Stylist styling a client's hair at Urban Hair Cabbagetown"
               className="w-full aspect-[4/5] object-cover shadow-2xl"
             />
           </div>
