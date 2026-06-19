@@ -100,7 +100,7 @@ export default function Services() {
               Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies — for your hair and beyond — designed for ultimate health, renewal, and relaxation.
             </p>
             <div className="flex flex-wrap justify-center gap-3 mb-8">
-              {["Hair Botox", "Scalp Therapy", "Facials", "Deep Conditioning", "Wellness Rituals"].map((t) => (
+              {["Hair Botox", "Nanoplastia", "Keratin", "Collagen", "Scalp Therapy", "Deep Conditioning"].map((t) => (
                 <span
                   key={t}
                   className="text-xs uppercase tracking-[0.15em] font-medium text-primary-foreground/90 border border-white/20 rounded-full px-4 py-1.5"
