@@ -1,3 +1,4 @@
+import salonImg from "@/assets/images/salon-styling.jpg";
 import { ArrowRight, Leaf, Lock, Scissors, MapPin } from "lucide-react";
 
 export default function About() {
@@ -9,20 +10,11 @@ export default function About() {
           
           <div className="lg:col-span-6 relative">
             <div className="absolute -inset-4 bg-secondary -z-10 transform -rotate-2 origin-bottom-right"></div>
-            <div className="shadow-xl overflow-hidden">
-              <iframe
-                title="Urban Hair Cabbagetown location map"
-                src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
-                className="w-full aspect-[4/5] border-0 block"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
-            </div>
-            <div className="mt-4 flex items-center gap-2 text-sm font-light text-primary/70">
-              <MapPin className="w-4 h-4 text-accent shrink-0" />
-              <span>200A Carlton St, Toronto, ON M5A 2L1</span>
-            </div>
+            <img
+              src={salonImg}
+              alt="Stylist styling a client's hair at Urban Hair Cabbagetown"
+              className="w-full aspect-[4/5] object-cover shadow-xl"
+            />
           </div>
 
           <div className="lg:col-span-6">
@@ -72,6 +64,30 @@ export default function About() {
           <p className="font-serif text-2xl md:text-4xl leading-relaxed italic text-white/90">
             "Your hair is your finest accessory. My goal is to nourish its natural texture, protect its health, and craft a shape that feels authentically you."
           </p>
+        </div>
+      </section>
+
+      {/* Find Us */}
+      <section className="py-24 px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-12">
+            <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Find Us</h2>
+            <h3 className="text-3xl md:text-4xl font-serif text-primary mb-4">Visit The Studio</h3>
+            <div className="flex items-center justify-center gap-2 text-base font-light text-primary/70">
+              <MapPin className="w-4 h-4 text-accent shrink-0" />
+              <span>200A Carlton St, Toronto, ON M5A 2L1</span>
+            </div>
+          </div>
+          <div className="shadow-xl overflow-hidden border border-border">
+            <iframe
+              title="Urban Hair Cabbagetown location map"
+              src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
+              className="w-full h-[420px] border-0 block"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
         </div>
       </section>
 

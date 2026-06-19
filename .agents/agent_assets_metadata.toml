@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "njsxDYSxfGPX0Za53jm26"
@@ -66,3 +65,9 @@ id = "8GdD4bZllkZLBPxZz89EV"
 uri = "file://artifacts/hair-spa/src/assets/images/botanical.png"
 type = "image"
 title = "botanical sprig accent"
+
+[[outputs]]
+id = "Gl1CtnUshuOv3QI-9glcf"
+uri = "file://attached_assets/stock_images/salon_hair_styling.jpg"
+type = "image"
+title = "professional hair salon stylist styling client's hair, elegant modern salon, natural light"

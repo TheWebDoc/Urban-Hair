@@ -141,6 +141,17 @@ export default function Contact() {
                 <p className="text-center text-xs text-primary/50 mt-4 uppercase tracking-wider">or text 647-995-5467</p>
               </div>
             </div>
+
+            <div className="mt-8 shadow-md overflow-hidden border border-border">
+              <iframe
+                title="Urban Hair Cabbagetown location map"
+                src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
+                className="w-full h-72 border-0 block"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
           </div>
 
         </div>
