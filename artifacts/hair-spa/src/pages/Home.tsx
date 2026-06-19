@@ -231,21 +231,21 @@ export default function Home() {
       {/* Featured In */}
       <section className="py-20 bg-background border-t border-border">
         <div className="container mx-auto px-6 max-w-5xl">
-          <p className="text-center text-sm font-sans font-semibold uppercase tracking-[0.2em] text-primary/50 mb-10">Recognized By</p>
+          <p className="text-center text-sm font-sans font-semibold uppercase tracking-[0.2em] text-black mb-10">Voted #1 By</p>
           <div className="flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-24">
-            <a href="https://clevercanadian.ca/top-hair-salons-toronto" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
-              <span className="font-serif text-2xl text-primary">Clever Canadian</span>
-              <span className="text-xs uppercase tracking-widest text-accent">Top Hair Salons</span>
+            <a href="https://clevercanadian.ca/top-hair-salons-toronto" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 transition-all hover:-translate-y-1">
+              <span className="font-serif text-2xl text-black">Clever Canadian</span>
+              <span className="text-xs uppercase tracking-widest text-black">Top Hair Salons</span>
             </a>
             
-            <a href="https://www.thebesttoronto.com/best-hair-salons-toronto/" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
-              <span className="font-serif text-2xl text-primary">The Best Toronto</span>
-              <span className="text-xs uppercase tracking-widest text-accent">Best Hair Salons</span>
+            <a href="https://www.thebesttoronto.com/best-hair-salons-toronto/" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 transition-all hover:-translate-y-1">
+              <span className="font-serif text-2xl text-black">The Best Toronto</span>
+              <span className="text-xs uppercase tracking-widest text-black">Best Hair Salons</span>
             </a>
             
-            <a href="https://www.thebesttoronto.com/top-hair-colorists-toronto/" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 grayscale hover:grayscale-0 transition-all opacity-60 hover:opacity-100">
-              <span className="font-serif text-2xl text-primary">The Best Toronto</span>
-              <span className="text-xs uppercase tracking-widest text-accent">Top Hair Colorists</span>
+            <a href="https://www.thebesttoronto.com/top-hair-colorists-toronto/" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 transition-all hover:-translate-y-1">
+              <span className="font-serif text-2xl text-black">The Best Toronto</span>
+              <span className="text-xs uppercase tracking-widest text-black">Top Hair Colorists</span>
             </a>
           </div>
         </div>
