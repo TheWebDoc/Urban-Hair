@@ -233,7 +233,7 @@ export default function Home() {
         <div className="container mx-auto px-6 max-w-5xl">
           <div className="text-center mb-12">
             <h2 className="font-serif text-3xl md:text-4xl text-black leading-tight">
-              Voted as the <span className="text-accent font-semibold">No.&nbsp;1</span> Hair Salon in Toronto
+              Voted as the <span className="text-accent font-sans font-bold">No.&nbsp;1</span> Hair Salon in Toronto
             </h2>
           </div>
           <div className="flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-24">
