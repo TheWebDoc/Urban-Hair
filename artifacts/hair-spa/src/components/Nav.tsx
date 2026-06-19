@@ -38,11 +38,14 @@ export function Nav() {
       }`}
     >
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-3 group">
-          <span className={`font-serif font-medium text-2xl tracking-wide uppercase transition-colors group-hover:text-accent ${
+        <Link href="/" className="group inline-flex flex-col leading-[0.9]">
+          <span className={`font-serif font-medium text-2xl md:text-[1.9rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
             transparent ? "text-primary-foreground" : "text-primary"
           }`}>
-            Urban Hair <span className="text-accent">Cabbagetown</span>
+            Urban Hair
+          </span>
+          <span className="font-serif text-accent text-sm md:text-base self-end tracking-wide mt-0.5">
+            Cabbagetown
           </span>
         </Link>
         
