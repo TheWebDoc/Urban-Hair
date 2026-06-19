@@ -218,9 +218,9 @@ export default function Home() {
                 <img src={bobImg} alt="Extensions & Texture" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100" />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-8">
-                <h4 className="text-2xl font-serif text-white mb-2 transform group-hover:-translate-y-2 transition-transform duration-300">Extensions & Perms</h4>
+                <h4 className="text-2xl font-serif text-white mb-2 transform group-hover:-translate-y-2 transition-transform duration-300">Hair Treatment</h4>
                 <p className="text-white/80 text-sm font-light opacity-0 group-hover:opacity-100 group-hover:-translate-y-2 transition-all duration-300 delay-100">
-                  Volume, length, and texture enhancements designed to look entirely natural.
+                  Restorative, nourishing treatments that bring your hair back to health and shine.
                 </p>
               </div>
             </Link>
