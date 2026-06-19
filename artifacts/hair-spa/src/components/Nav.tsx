@@ -38,26 +38,24 @@ export function Nav() {
       }`}
     >
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="group inline-flex items-baseline gap-x-2 md:gap-x-2.5">
+        <Link href="/" className="group grid grid-cols-[auto_auto] items-baseline gap-x-2 md:gap-x-2.5 leading-none">
           <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
             transparent ? "text-primary-foreground" : "text-primary"
           }`}>
             Urban
           </span>
-          <span className="inline-flex flex-col leading-[0.9]">
-            <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
-              transparent ? "text-primary-foreground" : "text-primary"
-            }`}>
-              Hair
-            </span>
-            <span className={`block w-full h-px my-1 transition-colors ${
-              transparent ? "bg-white" : "bg-primary/40"
-            }`} />
-            <span className={`font-serif text-sm md:text-base tracking-wide transition-colors ${
-              transparent ? "text-primary-foreground" : "text-primary"
-            }`}>
-              Cabbagetown
-            </span>
+          <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
+            transparent ? "text-primary-foreground" : "text-primary"
+          }`}>
+            Hair
+          </span>
+          <span className={`col-span-2 block w-full h-px my-1 transition-colors ${
+            transparent ? "bg-white" : "bg-primary/40"
+          }`} />
+          <span className={`col-start-2 font-serif text-sm md:text-base tracking-wide transition-colors ${
+            transparent ? "text-primary-foreground" : "text-primary"
+          }`}>
+            Cabbagetown
           </span>
         </Link>
         
