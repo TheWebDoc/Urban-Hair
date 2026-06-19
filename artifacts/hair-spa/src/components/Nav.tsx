@@ -38,17 +38,26 @@ export function Nav() {
       }`}
     >
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="group inline-flex flex-col leading-[0.9]">
-          <span className={`font-serif font-medium text-2xl md:text-[1.9rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
+        <Link href="/" className="group inline-flex items-baseline gap-x-2 md:gap-x-2.5">
+          <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
             transparent ? "text-primary-foreground" : "text-primary"
           }`}>
-            Urban Hair
+            Urban
           </span>
-          <span className={`block w-full h-px my-1 transition-colors ${
-            transparent ? "bg-white" : "bg-primary/40"
-          }`} />
-          <span className="font-serif text-accent text-sm md:text-base self-end tracking-wide mt-0.5">
-            Cabbagetown
+          <span className="inline-flex flex-col leading-[0.9]">
+            <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
+              transparent ? "text-primary-foreground" : "text-primary"
+            }`}>
+              Hair
+            </span>
+            <span className={`block w-full h-px my-1 transition-colors ${
+              transparent ? "bg-white" : "bg-primary/40"
+            }`} />
+            <span className={`font-serif text-sm md:text-base tracking-wide transition-colors ${
+              transparent ? "text-primary-foreground" : "text-primary"
+            }`}>
+              Cabbagetown
+            </span>
           </span>
         </Link>
         
