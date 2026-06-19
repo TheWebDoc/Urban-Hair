@@ -44,6 +44,9 @@ export function Nav() {
           }`}>
             Urban Hair
           </span>
+          <span className={`block w-full h-px my-1 transition-colors ${
+            transparent ? "bg-white" : "bg-primary/40"
+          }`} />
           <span className="font-serif text-accent text-sm md:text-base self-end tracking-wide mt-0.5">
             Cabbagetown
           </span>
