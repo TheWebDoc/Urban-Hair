@@ -12,7 +12,7 @@ export default function Home() {
     <div className="flex flex-col w-full bg-background animate-in fade-in duration-700">
       
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-primary">
+      <section className="relative min-h-[90vh] flex items-center pt-32 md:pt-44 overflow-hidden bg-primary">
         <div className="absolute inset-0 z-0">
           <img
             src={heroImg}
