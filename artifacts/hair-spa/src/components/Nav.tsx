@@ -42,7 +42,7 @@ export function Nav() {
           <span className={`font-serif font-medium text-2xl tracking-wide uppercase transition-colors group-hover:text-accent ${
             transparent ? "text-primary-foreground" : "text-primary"
           }`}>
-            Urban Hair
+            Urban Hair <span className="text-accent">Cabbagetown</span>
           </span>
         </Link>
         
