@@ -60,3 +60,9 @@ id = "_X9m_w5YatmeOYAtnWoXE"
 uri = "file://artifacts/hair-spa/src/assets/images/cut-color.png"
 type = "image"
 title = "red colour realistic"
+
+[[generated]]
+id = "8GdD4bZllkZLBPxZz89EV"
+uri = "file://artifacts/hair-spa/src/assets/images/botanical.png"
+type = "image"
+title = "botanical sprig accent"

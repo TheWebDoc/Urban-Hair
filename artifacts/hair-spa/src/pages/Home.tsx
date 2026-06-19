@@ -1,6 +1,7 @@
-import { ArrowRight, Leaf, Lock, Sparkles, Star, Heart } from "lucide-react";
+import { ArrowRight, Leaf, Lock, Sparkles, Star, Heart, Waves, Flower2, MapPin } from "lucide-react";
 import { Link } from "wouter";
 import heroImg from "@/assets/images/hero.png";
+import botanicalImg from "@/assets/images/botanical.png";
 import curlsImg from "@/assets/images/cut-curls.png";
 import balayageImg from "@/assets/images/cut-balayage.png";
 import bobImg from "@/assets/images/cut-bob.png";
@@ -30,14 +31,38 @@ export default function Home() {
               </span>
             </div>
             
-            <h1 className="text-6xl md:text-7xl lg:text-8xl font-serif leading-[1.05] mb-8 text-primary-foreground opacity-0 animate-[fadeInUp_1s_ease-out_0.4s_forwards]">
+            <h1 className="text-6xl md:text-7xl lg:text-8xl font-serif leading-[1.05] mb-6 text-primary-foreground opacity-0 animate-[fadeInUp_1s_ease-out_0.4s_forwards]">
               House of <br />
               <span className="text-accent italic font-light">All Textures</span>
             </h1>
+
+            <div className="w-24 h-px bg-accent mb-8 opacity-0 animate-[fadeInUp_1s_ease-out_0.5s_forwards]" />
             
-            <p className="text-lg md:text-xl text-primary-foreground/85 mb-12 leading-relaxed font-light max-w-lg opacity-0 animate-[fadeInUp_1s_ease-out_0.6s_forwards]">
+            <p className="text-lg md:text-xl text-primary-foreground/85 mb-10 leading-relaxed font-light max-w-lg opacity-0 animate-[fadeInUp_1s_ease-out_0.6s_forwards]">
               A private, boutique hair-spa sanctuary offering expert personalized care. Specializing in curly hair and exclusively vegan color.
             </p>
+
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-6 mb-10 opacity-0 animate-[fadeInUp_1s_ease-out_0.7s_forwards]">
+              {[
+                { icon: Sparkles, label: "Curly Specialist" },
+                { icon: Waves, label: "All Textures" },
+                { icon: Leaf, label: "Vegan Colour" },
+                { icon: Lock, label: "Hijabi Room" },
+                { icon: Flower2, label: "Organic Care" },
+              ].map((f, i, arr) => (
+                <div key={f.label} className="flex items-center gap-x-4">
+                  <div className="flex flex-col items-center text-center gap-2 w-[80px]">
+                    <f.icon className="w-6 h-6 text-accent" strokeWidth={1.3} />
+                    <span className="text-[10px] uppercase tracking-[0.15em] text-primary-foreground/80 font-medium leading-tight">
+                      {f.label}
+                    </span>
+                  </div>
+                  {i < arr.length - 1 && (
+                    <span className="hidden sm:block w-px h-10 bg-primary-foreground/20" />
+                  )}
+                </div>
+              ))}
+            </div>
             
             <div className="flex flex-col sm:flex-row items-center gap-6 opacity-0 animate-[fadeInUp_1s_ease-out_0.8s_forwards]">
               <Link
@@ -56,37 +81,54 @@ export default function Home() {
                 <ArrowRight className="w-4 h-4 transform group-hover:translate-x-2 transition-transform" />
               </Link>
             </div>
+
+            <div className="flex items-center gap-2 mt-10 opacity-0 animate-[fadeInUp_1s_ease-out_0.9s_forwards]">
+              <MapPin className="w-4 h-4 text-accent" />
+              <span className="text-xs uppercase tracking-[0.2em] text-primary-foreground/70">
+                Proudly located in Cabbagetown
+              </span>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Feature Badges Strip */}
-      <section className="bg-primary text-primary-foreground py-16 relative z-20 -mt-8 mx-6 lg:mx-12 shadow-2xl">
-        <div className="container mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 divide-y md:divide-y-0 md:divide-x divide-primary-foreground/20 text-center">
-            <div className="flex flex-col items-center gap-5 pt-6 md:pt-0 px-4 group">
-              <div className="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Sparkles className="w-6 h-6 text-accent" strokeWidth={1.5} />
+      {/* Luxurious Care Value Band */}
+      <section className="relative bg-secondary py-20 md:py-24 overflow-hidden">
+        <img
+          src={botanicalImg}
+          alt=""
+          aria-hidden="true"
+          className="hidden md:block absolute left-0 bottom-0 w-44 lg:w-60 opacity-80 -translate-x-4 translate-y-4 pointer-events-none select-none"
+        />
+        <img
+          src={botanicalImg}
+          alt=""
+          aria-hidden="true"
+          className="hidden lg:block absolute right-0 top-0 w-40 opacity-50 translate-x-6 -translate-y-6 -scale-x-100 pointer-events-none select-none"
+        />
+        <div className="container mx-auto px-6 md:px-12 relative z-10">
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <h2 className="text-2xl md:text-3xl font-serif tracking-wide text-primary mb-3 uppercase">
+              Luxurious Care. Visible Results.
+            </h2>
+            <p className="font-serif italic text-lg md:text-xl text-accent">
+              For hair that feels as good as it looks.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-0 md:divide-x divide-primary/15 max-w-5xl mx-auto">
+            {[
+              { icon: Leaf, title: "Organic & Vegan", desc: "Clean, cruelty-free colour lines that respect your hair and the planet." },
+              { icon: Heart, title: "Expert, Personalized", desc: "Unhurried, one-on-one care tailored to you in a private, intimate setting." },
+              { icon: Sparkles, title: "Healthy, Lasting Beauty", desc: "Results that protect your hair's integrity and keep it shining for the long run." },
+            ].map((v) => (
+              <div key={v.title} className="flex flex-col items-center text-center px-6">
+                <div className="w-12 h-12 rounded-full border border-accent/40 flex items-center justify-center mb-5">
+                  <v.icon className="w-5 h-5 text-accent" strokeWidth={1.5} />
+                </div>
+                <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-primary mb-3">{v.title}</h3>
+                <p className="text-sm font-light text-muted-foreground leading-relaxed max-w-[240px]">{v.desc}</p>
               </div>
-              <h3 className="font-serif text-xl tracking-wide">Curly Hair Specialist</h3>
-              <p className="text-sm font-light text-primary-foreground/70">Expert cuts & care for every wave, curl, and coil.</p>
-            </div>
-            
-            <div className="flex flex-col items-center gap-5 pt-10 md:pt-0 px-4 group">
-              <div className="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Lock className="w-6 h-6 text-accent" strokeWidth={1.5} />
-              </div>
-              <h3 className="font-serif text-xl tracking-wide">Private Hijabi Room</h3>
-              <p className="text-sm font-light text-primary-foreground/70">A dedicated, respectful space for women wearing hijabs.</p>
-            </div>
-            
-            <div className="flex flex-col items-center gap-5 pt-10 md:pt-0 px-4 group">
-              <div className="w-14 h-14 rounded-full bg-accent/20 flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Leaf className="w-6 h-6 text-accent" strokeWidth={1.5} />
-              </div>
-              <h3 className="font-serif text-xl tracking-wide">Vegan & Organic</h3>
-              <p className="text-sm font-light text-primary-foreground/70">Exclusive clean-ingredient colour lines for lasting health.</p>
-            </div>
+            ))}
           </div>
         </div>
       </section>
@@ -209,28 +251,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Value Prop Strip */}
-      <section className="bg-primary py-12">
-        <div className="container mx-auto px-6">
-          <div className="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 text-center md:text-left text-primary-foreground font-light text-sm tracking-wide">
-            <div className="flex items-center gap-3">
-              <Leaf className="w-5 h-5 text-accent" />
-              <span>Organic & Sustainable Ingredients</span>
-            </div>
-            <div className="hidden md:block w-1 h-1 rounded-full bg-accent/50"></div>
-            <div className="flex items-center gap-3">
-              <Heart className="w-5 h-5 text-accent" />
-              <span>Expert, Personalized Attention</span>
-            </div>
-            <div className="hidden md:block w-1 h-1 rounded-full bg-accent/50"></div>
-            <div className="flex items-center gap-3">
-              <Sparkles className="w-5 h-5 text-accent" />
-              <span>Healthy, Lasting Results</span>
-            </div>
-          </div>
-        </div>
-      </section>
-      
     </div>
   );
 }

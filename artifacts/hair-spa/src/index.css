@@ -88,3 +88,10 @@
     transform: translateY(0);
   }
 }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-["] {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+}
