@@ -61,16 +61,43 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="flex gap-6 group">
-                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
-                  <Instagram className="w-5 h-5 text-accent" />
-                </div>
-                <div className="pt-2">
-                  <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-2">Instagram</h3>
-                  <a href="https://www.instagram.com/urban_hair_cabbagetown_toronto/" target="_blank" rel="noreferrer" className="text-primary text-lg font-light hover:text-accent transition-colors border-b border-transparent hover:border-accent">
-                    @urban_hair_cabbagetown_toronto
-                  </a>
-                </div>
+            </div>
+
+            <div className="mt-12 pt-10 border-t border-border">
+              <h3 className="font-sans font-semibold uppercase tracking-widest text-xs text-primary/50 mb-5">Follow Us</h3>
+              <div className="grid sm:grid-cols-2 gap-4">
+                <a
+                  href="https://www.instagram.com/urban_hair_cabbagetown_toronto/"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-testid="contact-instagram"
+                  className="group flex items-center gap-4 p-4 bg-secondary/50 border border-border hover:border-accent hover:bg-accent/5 transition-all duration-300"
+                >
+                  <div className="w-11 h-11 rounded-full bg-accent/10 flex items-center justify-center shrink-0 group-hover:bg-accent transition-colors">
+                    <Instagram className="w-5 h-5 text-accent group-hover:text-white transition-colors" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-sans font-semibold text-sm text-primary">Instagram</p>
+                    <p className="text-sm font-light text-primary/60 truncate group-hover:text-accent transition-colors">@urban_hair_cabbagetown_toronto</p>
+                  </div>
+                </a>
+                <a
+                  href="https://www.tiktok.com/@Urbanhair.ca"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-testid="contact-tiktok"
+                  className="group flex items-center gap-4 p-4 bg-secondary/50 border border-border hover:border-accent hover:bg-accent/5 transition-all duration-300"
+                >
+                  <div className="w-11 h-11 rounded-full bg-accent/10 flex items-center justify-center shrink-0 group-hover:bg-accent transition-colors">
+                    <svg className="w-5 h-5 text-accent group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M16.5 3c.3 2.2 1.6 3.9 3.8 4.2v2.6c-1.3.1-2.6-.2-3.8-.9v5.9c0 3.3-2.5 5.7-5.6 5.7C7.7 20.5 5.4 18 5.6 14.9c.2-2.7 2.4-4.7 5.1-4.6.4 0 .8.1 1.2.2v2.7c-.4-.1-.7-.2-1.1-.2-1.4-.1-2.6 1-2.6 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.2 2.6-2.7V3h3.2z" />
+                    </svg>
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-sans font-semibold text-sm text-primary">TikTok</p>
+                    <p className="text-sm font-light text-primary/60 truncate group-hover:text-accent transition-colors">@Urbanhair.ca</p>
+                  </div>
+                </a>
               </div>
             </div>
           </div>
