@@ -243,7 +243,7 @@ export default function Home() {
               Instagram
             </a>
             <a
-              href="https://www.tiktok.com/@urban_hair_cabbagetown_toronto"
+              href="https://www.tiktok.com/@Urbanhair.ca"
               target="_blank"
               rel="noreferrer"
               data-testid="social-tiktok"

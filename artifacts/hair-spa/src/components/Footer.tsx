@@ -26,7 +26,7 @@ export function Footer() {
               <Instagram className="h-4 w-4" />
             </a>
             <a
-              href="https://www.tiktok.com/@urban_hair_cabbagetown_toronto"
+              href="https://www.tiktok.com/@Urbanhair.ca"
               target="_blank"
               rel="noreferrer"
               className="w-10 h-10 rounded-full border border-primary-foreground/20 flex items-center justify-center text-primary-foreground hover:bg-accent hover:border-accent hover:text-white transition-all duration-300"
