@@ -24,13 +24,6 @@ export default function Home() {
 
         <div className="container mx-auto px-6 md:px-12 relative z-10 grid lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 xl:col-span-6">
-            <div className="inline-flex items-center gap-3 mb-8 opacity-0 animate-[fadeInUp_1s_ease-out_0.2s_forwards]">
-              <span className="w-12 h-px bg-accent"></span>
-              <span className="text-accent font-sans text-xs font-semibold tracking-[0.2em] uppercase">
-                Toronto's Cabbagetown
-              </span>
-            </div>
-            
             <h1 className="text-6xl md:text-7xl lg:text-8xl font-serif leading-[1.05] mb-6 text-primary-foreground opacity-0 animate-[fadeInUp_1s_ease-out_0.4s_forwards]">
               House of <br />
               <span className="text-accent italic font-light">All Textures</span>
