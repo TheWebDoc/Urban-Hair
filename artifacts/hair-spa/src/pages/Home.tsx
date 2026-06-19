@@ -231,7 +231,10 @@ export default function Home() {
       {/* Featured In */}
       <section className="py-20 bg-background border-t border-border">
         <div className="container mx-auto px-6 max-w-5xl">
-          <p className="text-center text-sm font-sans font-semibold uppercase tracking-[0.2em] text-black mb-10">Voted #1 By</p>
+          <div className="text-center mb-12">
+            <h2 className="font-serif text-3xl md:text-4xl text-black leading-tight">Voted as the #1 hair salon in Toronto</h2>
+            <p className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-black mt-4">Voted #1 By</p>
+          </div>
           <div className="flex flex-col md:flex-row items-center justify-center gap-12 lg:gap-24">
             <a href="https://clevercanadian.ca/top-hair-salons-toronto" target="_blank" rel="noreferrer" className="group flex flex-col items-center gap-2 transition-all hover:-translate-y-1">
               <span className="font-serif text-2xl text-black">Clever Canadian</span>
