@@ -1,5 +1,4 @@
-import toolsImg from "@/assets/images/tools.png";
-import { ArrowRight, Leaf, Lock, Scissors } from "lucide-react";
+import { ArrowRight, Leaf, Lock, Scissors, MapPin } from "lucide-react";
 
 export default function About() {
   return (
@@ -10,11 +9,20 @@ export default function About() {
           
           <div className="lg:col-span-6 relative">
             <div className="absolute -inset-4 bg-secondary -z-10 transform -rotate-2 origin-bottom-right"></div>
-            <img 
-              src={toolsImg} 
-              alt="Salon styling tools" 
-              className="w-full aspect-[4/5] object-cover shadow-xl grayscale-[20%]"
-            />
+            <div className="shadow-xl overflow-hidden">
+              <iframe
+                title="Urban Hair Cabbagetown location map"
+                src="https://www.google.com/maps?q=200A%20Carlton%20St%2C%20Toronto%2C%20ON%20M5A%202L1&output=embed"
+                className="w-full aspect-[4/5] border-0 block"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+            </div>
+            <div className="mt-4 flex items-center gap-2 text-sm font-light text-primary/70">
+              <MapPin className="w-4 h-4 text-accent shrink-0" />
+              <span>200A Carlton St, Toronto, ON M5A 2L1</span>
+            </div>
           </div>
 
           <div className="lg:col-span-6">
