@@ -21,8 +21,21 @@ export function Footer() {
               rel="noreferrer"
               className="w-10 h-10 rounded-full border border-primary-foreground/20 flex items-center justify-center text-primary-foreground hover:bg-accent hover:border-accent hover:text-white transition-all duration-300"
               data-testid="footer-instagram"
+              aria-label="Instagram"
             >
               <Instagram className="h-4 w-4" />
+            </a>
+            <a
+              href="https://www.tiktok.com/@urban_hair_cabbagetown_toronto"
+              target="_blank"
+              rel="noreferrer"
+              className="w-10 h-10 rounded-full border border-primary-foreground/20 flex items-center justify-center text-primary-foreground hover:bg-accent hover:border-accent hover:text-white transition-all duration-300"
+              data-testid="footer-tiktok"
+              aria-label="TikTok"
+            >
+              <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.5 3c.3 2.2 1.6 3.9 3.8 4.2v2.6c-1.3.1-2.6-.2-3.8-.9v5.9c0 3.3-2.5 5.7-5.6 5.7C7.7 20.5 5.4 18 5.6 14.9c.2-2.7 2.4-4.7 5.1-4.6.4 0 .8.1 1.2.2v2.7c-.4-.1-.7-.2-1.1-.2-1.4-.1-2.6 1-2.6 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.2 2.6-2.7V3h3.2z" />
+              </svg>
             </a>
           </div>
         </div>

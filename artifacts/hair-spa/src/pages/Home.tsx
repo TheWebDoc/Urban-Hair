@@ -1,4 +1,4 @@
-import { ArrowRight, Leaf, Lock, Sparkles, Star, Heart, Waves, Flower2, MapPin } from "lucide-react";
+import { ArrowRight, Leaf, Lock, Sparkles, Star, Heart, Waves, Flower2, MapPin, Instagram } from "lucide-react";
 import { Link } from "wouter";
 import heroImg from "@/assets/images/hero.png";
 import botanicalImg from "@/assets/images/botanical.png";
@@ -217,6 +217,43 @@ export default function Home() {
                 </p>
               </div>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Follow Along — Social */}
+      <section className="py-24 px-6 bg-primary text-primary-foreground text-center relative overflow-hidden">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-72 bg-accent/10 rounded-full blur-3xl"></div>
+        <div className="container mx-auto max-w-2xl relative z-10 flex flex-col items-center">
+          <span className="text-accent font-sans text-xs font-semibold tracking-[0.25em] uppercase mb-4">Follow Along</span>
+          <h2 className="font-serif text-4xl md:text-5xl mb-5">See Our Latest Work</h2>
+          <p className="text-primary-foreground/80 font-light mb-10 max-w-md">
+            Step inside the studio and explore transformations, textures, and colour on Instagram and TikTok.
+          </p>
+          <p className="font-serif italic text-accent text-xl md:text-2xl mb-10">@urban_hair_cabbagetown_toronto</p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="https://www.instagram.com/urban_hair_cabbagetown_toronto/"
+              target="_blank"
+              rel="noreferrer"
+              data-testid="social-instagram"
+              className="group inline-flex items-center gap-3 bg-accent text-white px-8 py-4 font-semibold uppercase tracking-widest text-sm hover:bg-accent/90 transition-colors shadow-xl"
+            >
+              <Instagram className="w-5 h-5" strokeWidth={1.6} />
+              Instagram
+            </a>
+            <a
+              href="https://www.tiktok.com/@urban_hair_cabbagetown_toronto"
+              target="_blank"
+              rel="noreferrer"
+              data-testid="social-tiktok"
+              className="group inline-flex items-center gap-3 border border-primary-foreground/30 text-primary-foreground px-8 py-4 font-semibold uppercase tracking-widest text-sm hover:border-accent hover:text-accent transition-colors"
+            >
+              <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.5 3c.3 2.2 1.6 3.9 3.8 4.2v2.6c-1.3.1-2.6-.2-3.8-.9v5.9c0 3.3-2.5 5.7-5.6 5.7C7.7 20.5 5.4 18 5.6 14.9c.2-2.7 2.4-4.7 5.1-4.6.4 0 .8.1 1.2.2v2.7c-.4-.1-.7-.2-1.1-.2-1.4-.1-2.6 1-2.6 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.2 2.6-2.7V3h3.2z" />
+              </svg>
+              TikTok
+            </a>
           </div>
         </div>
       </section>
