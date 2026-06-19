@@ -97,7 +97,7 @@ export default function Services() {
               "True beauty stems from the health of the scalp and the integrity of the hair."
             </p>
             <p className="text-primary-foreground/80 font-light mb-6">
-              Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies designed for ultimate hair health.
+              Our restorative spa treatment menu and pricing is coming soon. We are carefully curating organic, deeply nourishing therapies — including Hair Botox — designed for ultimate hair health.
             </p>
             <p className="text-white text-lg font-serif">
               Contact us for current availability and rates:<br />
