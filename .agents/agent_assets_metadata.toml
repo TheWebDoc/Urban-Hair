@@ -71,3 +71,9 @@ id = "Gl1CtnUshuOv3QI-9glcf"
 uri = "file://attached_assets/stock_images/salon_hair_styling.jpg"
 type = "image"
 title = "professional hair salon stylist styling client's hair, elegant modern salon, natural light"
+
+[[outputs]]
+id = "dSJsepSi-trdVu0c6GKMk"
+uri = "file://urban-hair-cabbagetown-netlify.zip"
+type = "unspecified"
+title = "Urban Hair Cabbagetown — Netlify deploy package"
