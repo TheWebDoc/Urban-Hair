@@ -11,31 +11,61 @@ export default function Services() {
     }
   }, []);
 
-  const hairServices = [
-    { name: "Hair Service Consultation", duration: "15 min", price: "Complimentary" },
-    { name: "Wash & Blow Dry", duration: "30 min", price: "from $50" },
-    { name: "Dry Styling (No wash)", duration: "30 min", price: "from $40" },
-    { name: "Up-do's & Pin-ups", duration: "1 hr", price: "from $55" },
-    { name: "Women Haircut & Style", duration: "1 hr", price: "from $65" },
-    { name: "Men's Haircut", duration: "30 min", price: "from $40" },
-    { name: "Men's Color & Cut", duration: "1.5 hr", price: "from $110" },
-    { name: "Kids Cut (3 to 12)", duration: "1 hr", price: "$35 – $55" },
-    { name: "Root Touchup & Refresh Ends", duration: "1.5 hr", price: "from $85" },
-    { name: "Balayage / Ombre", duration: "2.5 hr", price: "from $220" },
-    { name: "Perm Curl", duration: "2 hr", price: "from $120" },
-    { name: "Full Highlights", duration: "2.75 hr", price: "from $225" },
-    { name: "Partial Highlights", duration: "1.5 hr", price: "from $185" },
-    { name: "Color Correction", duration: "2 hr", price: "from $175" },
-    { name: "Full Color (incl. blowout)", duration: "1.5 hr", price: "from $125" },
-    { name: "Root Color / Toner", duration: "1 hr", price: "from $85" },
-    { name: "Root Touchup Bleach & Toner", duration: "2 hr", price: "from $185" },
-    { name: "Tape Extensions", duration: "2 hr", price: "from $150" },
-    { name: "Hair Extension Removal", duration: "1.5 hr", price: "from $150" },
-    { name: "Great Length Extensions", duration: "4 hr", price: "from $250" },
-    { name: "Clip-In Extension Application", duration: "1 hr", price: "from $95" },
-    { name: "Buzz Cut", duration: "30 min", price: "from $35" },
-    { name: "Bang Creation", duration: "15 min", price: "$20" },
-    { name: "Hair Candling", duration: "1 hr", price: "from $70" },
+  const serviceCategories = [
+    {
+      category: "Styling",
+      items: [
+        { name: "Hair Service Consultation", duration: "15 min", price: "Complimentary" },
+        { name: "Wash & Blow Dry", duration: "30 min", price: "from $50" },
+        { name: "Dry Styling (No wash)", duration: "30 min", price: "from $40" },
+        { name: "Up-do's & Pin-ups", duration: "1 hr", price: "from $55" },
+      ],
+    },
+    {
+      category: "Haircuts",
+      items: [
+        { name: "Women Haircut & Style", duration: "1 hr", price: "from $65" },
+        { name: "Men's Haircut", duration: "30 min", price: "from $40" },
+        { name: "Kids Cut (3 to 12)", duration: "1 hr", price: "$35 – $55" },
+        { name: "Buzz Cut", duration: "30 min", price: "from $35" },
+        { name: "Bang Creation", duration: "15 min", price: "$20" },
+      ],
+    },
+    {
+      category: "Colours",
+      items: [
+        { name: "Men's Color & Cut", duration: "1.5 hr", price: "from $110" },
+        { name: "Root Touchup & Refresh Ends", duration: "1.5 hr", price: "from $85" },
+        { name: "Root Color / Toner", duration: "1 hr", price: "from $85" },
+        { name: "Full Color (incl. blowout)", duration: "1.5 hr", price: "from $125" },
+        { name: "Partial Highlights", duration: "1.5 hr", price: "from $185" },
+        { name: "Full Highlights", duration: "2.75 hr", price: "from $225" },
+        { name: "Balayage / Ombre", duration: "2.5 hr", price: "from $220" },
+        { name: "Root Touchup Bleach & Toner", duration: "2 hr", price: "from $185" },
+        { name: "Color Correction", duration: "2 hr", price: "from $175" },
+      ],
+    },
+    {
+      category: "Treatments",
+      items: [
+        { name: "Hair Candling", duration: "1 hr", price: "from $70" },
+      ],
+    },
+    {
+      category: "Extensions",
+      items: [
+        { name: "Clip-In Extension Application", duration: "1 hr", price: "from $95" },
+        { name: "Tape Extensions", duration: "2 hr", price: "from $150" },
+        { name: "Great Length Extensions", duration: "4 hr", price: "from $250" },
+        { name: "Hair Extension Removal", duration: "1.5 hr", price: "from $150" },
+      ],
+    },
+    {
+      category: "Curly Hair",
+      items: [
+        { name: "Perm Curl", duration: "2 hr", price: "from $120" },
+      ],
+    },
   ];
 
   return (
@@ -61,25 +91,35 @@ export default function Services() {
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-x-16 gap-y-8">
-            {hairServices.map((service, index) => (
-              <Link
-                key={index}
-                href={`/booking?service=${encodeURIComponent(service.name)}`}
-                className="flex justify-between items-baseline py-2 group cursor-pointer"
-                title={`Book ${service.name}`}
-              >
-                <div className="flex-1 pr-4 relative">
-                  <div className="flex flex-col">
-                    <h4 className="font-serif text-lg text-primary leading-tight group-hover:text-accent transition-colors">{service.name}</h4>
-                    <p className="text-xs text-primary/50 uppercase tracking-widest mt-1 font-sans">{service.duration}</p>
-                  </div>
-                  <div className="hidden sm:block absolute bottom-1 right-2 left-auto w-full border-b border-dotted border-border/60 -z-10"></div>
+          <div className="space-y-16">
+            {serviceCategories.map((group) => (
+              <div key={group.category}>
+                <div className="flex items-center gap-5 mb-8">
+                  <h3 className="font-serif text-2xl md:text-3xl text-primary whitespace-nowrap">{group.category}</h3>
+                  <div className="flex-1 h-px bg-border/70"></div>
                 </div>
-                <div className="font-sans font-medium text-primary whitespace-nowrap text-right shrink-0 group-hover:text-accent transition-colors">
-                  {service.price}
+                <div className="grid md:grid-cols-2 gap-x-16 gap-y-8">
+                  {group.items.map((service) => (
+                    <Link
+                      key={service.name}
+                      href={`/booking?service=${encodeURIComponent(service.name)}`}
+                      className="flex justify-between items-baseline py-2 group cursor-pointer"
+                      title={`Book ${service.name}`}
+                    >
+                      <div className="flex-1 pr-4 relative">
+                        <div className="flex flex-col">
+                          <h4 className="font-serif text-lg text-primary leading-tight group-hover:text-accent transition-colors">{service.name}</h4>
+                          <p className="text-xs text-primary/50 uppercase tracking-widest mt-1 font-sans">{service.duration}</p>
+                        </div>
+                        <div className="hidden sm:block absolute bottom-1 right-2 left-auto w-full border-b border-dotted border-border/60 -z-10"></div>
+                      </div>
+                      <div className="font-sans font-medium text-primary whitespace-nowrap text-right shrink-0 group-hover:text-accent transition-colors">
+                        {service.price}
+                      </div>
+                    </Link>
+                  ))}
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
           <p className="text-center text-sm text-primary/50 font-light mt-10 italic">
