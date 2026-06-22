@@ -1,4 +1,4 @@
-import rainbowImg from "@/assets/images/rainbow-hair.jpg";
+import moroccanoilImg from "@assets/moroccanoil-766890_1782154396654.webp";
 import { ArrowRight, Leaf, Lock, Scissors, MapPin } from "lucide-react";
 
 export default function About() {
@@ -11,8 +11,8 @@ export default function About() {
           <div className="lg:col-span-6 relative">
             <div className="absolute -inset-4 bg-secondary -z-10 transform -rotate-2 origin-bottom-right"></div>
             <img
-              src={rainbowImg}
-              alt="Vibrant rainbow colour work styled at Urban Hair Cabbagetown"
+              src={moroccanoilImg}
+              alt="Moroccanoil professional hair care collection used at Urban Hair Cabbagetown"
               className="w-full aspect-[4/5] object-cover shadow-xl"
             />
           </div>
