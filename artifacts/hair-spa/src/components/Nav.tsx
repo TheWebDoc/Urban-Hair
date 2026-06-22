@@ -38,7 +38,7 @@ export function Nav() {
       }`}
     >
       <div className="container mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="group grid grid-cols-[auto_auto] items-baseline gap-x-2 md:gap-x-2.5 leading-none">
+        <Link href="/" className="group grid grid-cols-[auto_auto] items-baseline gap-x-1 md:gap-x-1.5 leading-none">
           <span className={`font-serif font-medium text-3xl md:text-[2.2rem] tracking-[0.06em] [font-variant:small-caps] transition-colors group-hover:text-accent ${
             transparent ? "text-primary-foreground" : "text-primary"
           }`}>
