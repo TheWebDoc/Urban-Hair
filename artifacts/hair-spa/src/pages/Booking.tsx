@@ -1,6 +1,14 @@
-import { Phone, Mail, CalendarDays } from "lucide-react";
+import { Phone, Mail, CalendarDays, MessageSquare } from "lucide-react";
+import { useSearch } from "wouter";
 
 export default function Booking() {
+  const search = useSearch();
+  const selectedService = new URLSearchParams(search).get("service");
+  const smsBody = selectedService
+    ? `Hi! I'd like to book: ${selectedService}. My preferred dates/times are:`
+    : `Hi! I'd like to book an appointment. My preferred dates/times are:`;
+  const smsHref = `sms:+16479955467?body=${encodeURIComponent(smsBody)}`;
+
   return (
     <div className="flex flex-col w-full bg-background animate-in fade-in duration-700 pt-20 min-h-screen">
       
@@ -14,6 +22,22 @@ export default function Booking() {
 
       <section className="py-12 px-6 flex-1">
         <div className="container mx-auto max-w-4xl">
+
+          {selectedService && (
+            <div className="mb-10 bg-primary text-primary-foreground p-6 md:p-8 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-5 relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-2 h-full bg-accent"></div>
+              <div className="pl-2">
+                <p className="text-xs font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-1">You're Booking</p>
+                <p className="font-serif text-2xl text-white">{selectedService}</p>
+              </div>
+              <a
+                href={smsHref}
+                className="inline-flex items-center justify-center gap-2 bg-accent text-white px-7 py-3.5 font-semibold hover:bg-white hover:text-primary transition-colors uppercase tracking-[0.15em] text-sm whitespace-nowrap shrink-0"
+              >
+                <MessageSquare className="w-4 h-4" /> Text to Confirm
+              </a>
+            </div>
+          )}
 
           {/* Live Availability Calendar */}
           <div className="flex items-center justify-center gap-3 mb-6">

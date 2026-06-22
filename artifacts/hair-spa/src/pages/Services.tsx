@@ -63,7 +63,12 @@ export default function Services() {
           
           <div className="grid md:grid-cols-2 gap-x-16 gap-y-8">
             {hairServices.map((service, index) => (
-              <div key={index} className="flex justify-between items-baseline py-2 group">
+              <Link
+                key={index}
+                href={`/booking?service=${encodeURIComponent(service.name)}`}
+                className="flex justify-between items-baseline py-2 group cursor-pointer"
+                title={`Book ${service.name}`}
+              >
                 <div className="flex-1 pr-4 relative">
                   <div className="flex flex-col">
                     <h4 className="font-serif text-lg text-primary leading-tight group-hover:text-accent transition-colors">{service.name}</h4>
@@ -71,12 +76,15 @@ export default function Services() {
                   </div>
                   <div className="hidden sm:block absolute bottom-1 right-2 left-auto w-full border-b border-dotted border-border/60 -z-10"></div>
                 </div>
-                <div className="font-sans font-medium text-primary whitespace-nowrap text-right shrink-0">
+                <div className="font-sans font-medium text-primary whitespace-nowrap text-right shrink-0 group-hover:text-accent transition-colors">
                   {service.price}
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
+          <p className="text-center text-sm text-primary/50 font-light mt-10 italic">
+            Select any service above to start your booking.
+          </p>
 
           <div className="mt-16 bg-secondary/50 p-6 rounded-sm border border-border/50">
             <p className="text-sm text-primary/70 italic text-center font-light">
