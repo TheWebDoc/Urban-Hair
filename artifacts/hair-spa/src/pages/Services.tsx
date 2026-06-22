@@ -16,9 +16,10 @@ export default function Services() {
       category: "Styling",
       items: [
         { name: "Hair Service Consultation", duration: "15 min", price: "Complimentary" },
-        { name: "Wash & Blow Dry", duration: "30 min", price: "from $50" },
+        { name: "Wash & Blow Dry / Curls", duration: "30 min", price: "from $50" },
         { name: "Dry Styling (No wash)", duration: "30 min", price: "from $40" },
-        { name: "Up-do's & Pin-ups", duration: "1 hr", price: "from $55" },
+        { name: "Up-do's & Bridal Style", duration: "1 hr", price: "from $55" },
+        { name: "Braids", duration: "", price: "Inquire" },
       ],
     },
     {
@@ -29,6 +30,7 @@ export default function Services() {
         { name: "Kids Cut (3 to 12)", duration: "1 hr", price: "$35 – $55" },
         { name: "Buzz Cut", duration: "30 min", price: "from $35" },
         { name: "Bang Creation", duration: "15 min", price: "$20" },
+        { name: "Hair Candling", duration: "1 hr", price: "from $70" },
       ],
     },
     {
@@ -48,7 +50,15 @@ export default function Services() {
     {
       category: "Treatments",
       items: [
-        { name: "Hair Candling", duration: "1 hr", price: "from $70" },
+        { name: "Scalp Treatment", duration: "", price: "Inquire" },
+        { name: "Scalp & Hair Treatment", duration: "", price: "Inquire" },
+        { name: "Protein & Collagen Hair Treatment", duration: "", price: "Inquire" },
+        { name: "Botox Hair Treatment", duration: "", price: "Inquire" },
+        { name: "Nanoplastia", duration: "", price: "Inquire" },
+        { name: "Keratin", duration: "", price: "Inquire" },
+        { name: "Hair Relaxer", duration: "", price: "Inquire" },
+        { name: "Hair Texturizer", duration: "", price: "Inquire" },
+        { name: "Hair Perms", duration: "2 hr", price: "from $120" },
       ],
     },
     {
@@ -63,7 +73,8 @@ export default function Services() {
     {
       category: "Curly Hair",
       items: [
-        { name: "Perm Curl", duration: "2 hr", price: "from $120" },
+        { name: "Soak & Press", duration: "", price: "Inquire" },
+        { name: "Curly Hair Cut", duration: "", price: "Inquire" },
       ],
     },
   ];
@@ -109,7 +120,9 @@ export default function Services() {
                       <div className="flex-1 pr-4 relative">
                         <div className="flex flex-col">
                           <h4 className="font-serif text-lg text-primary leading-tight group-hover:text-accent transition-colors">{service.name}</h4>
-                          <p className="text-xs text-primary/50 uppercase tracking-widest mt-1 font-sans">{service.duration}</p>
+                          {service.duration && (
+                            <p className="text-xs text-primary/50 uppercase tracking-widest mt-1 font-sans">{service.duration}</p>
+                          )}
                         </div>
                         <div className="hidden sm:block absolute bottom-1 right-2 left-auto w-full border-b border-dotted border-border/60 -z-10"></div>
                       </div>
