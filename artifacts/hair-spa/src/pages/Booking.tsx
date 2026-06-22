@@ -16,7 +16,7 @@ export default function Booking() {
         <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Secure Your Spot</h2>
         <h1 className="text-4xl md:text-5xl font-serif mb-6 text-primary">Book Your Appointment</h1>
         <p className="text-lg text-primary/70 font-light leading-relaxed">
-          Check our live availability below, then send a quick text or call to reserve your spot — we'll confirm your appointment and add it straight to the calendar.
+          Pick a day below to see the open times, then book your spot in seconds — your appointment lands straight in our calendar and you'll get an email confirmation.
         </p>
       </section>
 
@@ -39,21 +39,33 @@ export default function Booking() {
             </div>
           )}
 
-          {/* Live Availability Calendar */}
+          {/* Live Booking Widget */}
           <div className="flex items-center justify-center gap-3 mb-6">
             <CalendarDays className="w-6 h-6 text-accent" strokeWidth={1.5} />
-            <h3 className="font-serif text-2xl text-primary">Live Availability</h3>
+            <h3 className="font-serif text-2xl text-primary">Choose Your Time</h3>
           </div>
           <div className="border border-border bg-white shadow-xl overflow-hidden">
             <iframe
-              title="Urban Hair Cabbagetown availability calendar"
-              src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FToronto&showPrint=0&src=aGFpcnNwYTc3QGdtYWlsLmNvbQ&src=YmN2MXBmODY3cjRwcXFndGRvOGNxcmR1MzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=ZW4uY2FuYWRpYW4jaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23039be5&color=%23d81b60&color=%230b8043"
-              className="w-full h-[600px] md:h-[700px] border-0 block"
+              title="Book an appointment at Urban Hair Cabbagetown"
+              src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0bT10ewg6AFAsb8yV3WdNc-0T-5aX0WF3s_iAzBdTTB_pZw6wJLsf1GvLqqARyfTbbRDfE9nvw?gv=true"
+              className="w-full h-[700px] md:h-[800px] border-0 block"
               loading="lazy"
             />
           </div>
           <p className="text-center text-sm text-primary/50 font-light mt-4">
-            Open slots are shown above. Text <span className="text-primary/70">647-995-5467</span> with your preferred time to confirm.
+            Pick a day, choose an open time, and confirm — that's it. Booking for a specific service? Mention it in the notes, or text <span className="text-primary/70">647-995-5467</span>.
+          </p>
+          <p className="text-center text-sm text-primary/50 font-light mt-2">
+            Calendar not loading?{" "}
+            <a
+              href="https://calendar.app.google/3BhvUFNsEoE1p6N5A"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent font-medium underline underline-offset-4 hover:text-primary transition-colors"
+            >
+              Open the booking page in a new tab
+            </a>
+            .
           </p>
 
           {/* Contact Fallback */}
