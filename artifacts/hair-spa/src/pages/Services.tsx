@@ -16,7 +16,7 @@ export default function Services() {
       category: "Styling",
       items: [
         { name: "Hair Service Consultation", duration: "15 min", price: "Complimentary" },
-        { name: "Wash & Blow Dry / Curls", duration: "30 min", price: "from $50" },
+        { name: "Wash & Blow Dry / Curls", duration: "30 min", price: "$45+" },
         { name: "Dry Styling (No wash)", duration: "30 min", price: "from $40" },
         { name: "Up-do's & Bridal Style", duration: "1 hr", price: "from $55" },
         { name: "Braids", duration: "", price: "Inquire" },
