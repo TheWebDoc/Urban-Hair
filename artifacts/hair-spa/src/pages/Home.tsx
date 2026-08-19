@@ -2,7 +2,7 @@ import { ArrowRight, Leaf, Lock, Sparkles, Star, Heart, Waves, Flower2, MapPin, 
 import { Link } from "wouter";
 import heroImg from "@/assets/images/hero.png";
 import botanicalImg from "@/assets/images/botanical.png";
-import curlsImg from "@/assets/images/cut-curls.png";
+import curlsImg from "@/assets/images/all-textures.avif";
 import balayageImg from "@/assets/images/vegan-colour-balayage.jpg";
 import bobImg from "@/assets/images/cut-bob.png";
 import blowoutImg from "@/assets/images/precision-cuts-styling.jpg";
