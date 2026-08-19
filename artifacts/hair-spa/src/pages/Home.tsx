@@ -4,7 +4,7 @@ import heroImg from "@/assets/images/hero.png";
 import botanicalImg from "@/assets/images/botanical.png";
 import curlsImg from "@/assets/images/all-textures.avif";
 import balayageImg from "@/assets/images/vegan-colour-balayage.jpg";
-import bobImg from "@/assets/images/cut-bob.png";
+import bobImg from "@/assets/images/hair-treatments.webp";
 import blowoutImg from "@/assets/images/precision-cuts-styling.jpg";
 
 export default function Home() {
@@ -208,7 +208,7 @@ export default function Home() {
 
             <Link href="/services" className="group block relative overflow-hidden bg-background shadow-md hover:shadow-xl transition-all duration-500">
               <div className="aspect-[3/4] overflow-hidden">
-                <img src={bobImg} alt="Extensions & Texture" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100" />
+                <img src={bobImg} alt="Smooth keratin-treated hair" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100" />
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-8">
                 <h4 className="text-2xl font-serif text-white mb-2 transform group-hover:-translate-y-2 transition-transform duration-300">Hair Treatments</h4>
