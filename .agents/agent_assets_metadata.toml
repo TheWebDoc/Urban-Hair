@@ -76,5 +76,5 @@ title = "professional hair salon stylist styling client's hair, elegant modern s
 id = "dSJsepSi-trdVu0c6GKMk"
 uri = "file://urban-hair-cabbagetown-netlify.zip"
 type = "unspecified"
-title = "Urban Hair Cabbagetown — corrected Netlify ZIP"
-description = "Verified production package with the permanent Netlify route fallback, so the Services page and other page links load correctly."
+title = "Urban Hair Cabbagetown — Netlify ZIP with Services fix"
+description = "Verified production package with the permanent Netlify route fallback for the Services page and all other site pages."
