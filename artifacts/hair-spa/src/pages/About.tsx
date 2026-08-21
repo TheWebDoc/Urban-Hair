@@ -20,7 +20,7 @@ export default function About() {
           <div className="lg:col-span-6">
             <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Our Story</h2>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif mb-6 text-primary leading-tight">
-              Urban Hair Cabbagetown
+              About Urban Hair Cabbagetown
             </h1>
             <p className="text-xl text-primary/60 font-serif italic mb-10">House of All Textures</p>
             

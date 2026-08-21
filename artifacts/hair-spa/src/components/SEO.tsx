@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 type SEOProps = {
   title: string;
   description: string;
@@ -9,7 +11,7 @@ const siteUrl = "https://urbanhair.ca";
 export function SEO({ title, description, path = "/" }: SEOProps) {
   const canonicalUrl = `${siteUrl}${path === "/" ? "/" : path}`;
 
-  if (typeof document !== "undefined") {
+  useEffect(() => {
     document.title = title;
 
     const updateMeta = (name: string, content: string) => {
@@ -46,7 +48,7 @@ export function SEO({ title, description, path = "/" }: SEOProps) {
       document.head.appendChild(canonical);
     }
     canonical.href = canonicalUrl;
-  }
+  }, [canonicalUrl, description, title]);
 
   return null;
 }

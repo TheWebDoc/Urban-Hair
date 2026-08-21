@@ -86,7 +86,7 @@ export default function Services() {
         <div className="absolute inset-0 z-0 opacity-10 mix-blend-overlay pointer-events-none" style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 1px, transparent 1px)', backgroundSize: '24px 24px' }}></div>
         <div className="relative z-10">
           <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Curated Offerings</h2>
-          <h1 className="text-5xl md:text-6xl font-serif mb-6 text-white">Service Menu</h1>
+          <h1 className="text-5xl md:text-6xl font-serif mb-6 text-white">Toronto Hair Salon Services</h1>
           <div className="w-16 h-px bg-accent mx-auto"></div>
         </div>
       </section>

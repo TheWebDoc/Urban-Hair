@@ -14,7 +14,7 @@ export default function Booking() {
       
       <section className="pt-20 pb-12 px-6 text-center max-w-3xl mx-auto">
         <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Secure Your Spot</h2>
-        <h1 className="text-4xl md:text-5xl font-serif mb-6 text-primary">Book Your Appointment</h1>
+        <h1 className="text-4xl md:text-5xl font-serif mb-6 text-primary">Book a Hair Appointment in Toronto</h1>
         <p className="text-lg text-primary/70 font-light leading-relaxed">
           Pick a day below to see the open times, then book your spot in seconds — your appointment lands straight in our calendar and you'll get an email confirmation.
         </p>

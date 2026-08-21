@@ -10,7 +10,7 @@ export default function Contact() {
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
         <div className="relative z-10">
           <h2 className="text-sm font-sans font-semibold uppercase tracking-[0.2em] text-accent mb-4">Visit The Studio</h2>
-          <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Contact & Hours</h1>
+          <h1 className="text-4xl md:text-5xl font-serif mb-6 text-white">Contact Urban Hair Cabbagetown</h1>
           <div className="w-16 h-px bg-accent mx-auto"></div>
         </div>
       </section>
