@@ -8,6 +8,8 @@ import Services from "@/pages/Services";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Booking from "@/pages/Booking";
+import Blog from "@/pages/Blog";
+import BlogPost from "@/pages/BlogPost";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 
@@ -21,6 +23,8 @@ function Router() {
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
       <Route path="/booking" component={Booking} />
+      <Route path="/blog" component={Blog} />
+      <Route path="/blog/:slug" component={BlogPost} />
       <Route component={NotFound} />
     </Switch>
   );

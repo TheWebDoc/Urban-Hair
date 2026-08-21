@@ -25,6 +25,7 @@ export function Nav() {
     { href: "/services", label: "Services" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
+    { href: "/blog", label: "Journal" },
   ];
 
   // Transparent, light-text mode only over the Home hero (before scrolling).
