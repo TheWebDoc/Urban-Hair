@@ -44,8 +44,20 @@ export default function BlogPost() {
       <section className="py-20 md:py-28 px-6">
         <div className="max-w-2xl mx-auto">
           <p className="text-xl md:text-2xl font-serif italic text-primary leading-relaxed mb-12">{post.excerpt}</p>
-          <div className="space-y-7 text-primary/75 font-light leading-relaxed">
-            {post.content.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          <div className="space-y-10 text-primary/75 font-light leading-relaxed">
+            {post.sections
+              ? post.sections.map((section, index) => (
+                <section key={`${section.heading}-${index}`}>
+                  {section.heading && <h2 className="font-serif text-3xl text-primary mb-5">{section.heading}</h2>}
+                  {section.paragraphs?.map((paragraph) => <p key={paragraph} className="mb-5 last:mb-0">{paragraph}</p>)}
+                  {section.bullets && (
+                    <ul className="list-disc pl-6 space-y-3 mt-5">
+                      {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                    </ul>
+                  )}
+                </section>
+              ))
+              : post.content.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
           <div className="mt-16 pt-8 border-t border-border">
             <p className="font-serif text-2xl text-primary mb-4">Ready for personalised advice?</p>
