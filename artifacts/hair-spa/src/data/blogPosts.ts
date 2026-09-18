@@ -175,6 +175,88 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "keratin-vs-nanoplastia-toronto",
+    title: "Keratin vs. Nanoplastia Hair Treatments in Toronto",
+    excerpt: "Compare keratin and nanoplastia treatments, understand which may suit your hair, and learn what to ask before booking in Toronto.",
+    date: "September 2026",
+    category: "Treatments",
+    image: treatmentImage,
+    readTime: "6 min read",
+    content: [],
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Between Toronto’s summer humidity, winter static, and the daily TTC commute, keeping your hair smooth can feel like a part-time job. If you’re tired of spending an hour wrestling with a blow-dryer every morning, you’ve probably looked into professional smoothing treatments. Keratin and nanoplastia are two of the most popular options right now for softer, more manageable hair, but they aren’t interchangeable buzzwords. The right choice depends entirely on your unique hair texture, colour history, and exactly how you want your hair to behave when you wake up.",
+        ],
+      },
+      {
+        heading: "What Does a Keratin Treatment Do?",
+        paragraphs: [
+          "Think of a keratin treatment as a protective, anti-frizz raincoat for your hair. Keratin is a protein your hair already naturally produces. During the service, we apply a formula that coats the hair cuticle, sealing it in with heat to create a smoother, shinier finish.",
+          "It is rarely a permanent straightener. Instead, it softens your natural curl or wave, making your hair infinitely easier to blow-dry and manage. Keratin might be your best bet if your goals are to:",
+        ],
+        bullets: [
+          "Slash your blow-dry and heat-styling time in half.",
+          "Tell humidity-induced frizz to back off.",
+          "Get a glossy, healthy-looking shine.",
+          "Make detangling a breeze.",
+          "Keep your hair’s natural body and movement, just with way less daily hassle.",
+        ],
+      },
+      {
+        heading: "What Is Nanoplastia?",
+        paragraphs: [
+          "If keratin is a smooth raincoat, nanoplastia is a more intensive structural overhaul. While nanoplastia covers a range of brand-specific formulas, it’s generally the go-to for clients who want a sleeker, noticeably straighter finish.",
+          "Instead of just coating the surface, nanoplastia treatments often work deeper to offer a highly controlled, ultra-glossy result. Because it’s a more intense process, we have to be extremely careful and assess your hair’s health first—especially if your hair is heavily bleached, relaxed, or showing signs of breakage.",
+        ],
+      },
+      {
+        heading: "The Key Differences",
+        paragraphs: [
+          "Forget asking which is better. The real question is: what can your hair handle, and what look are you actually going for?",
+        ],
+        bullets: [
+          "The vibe: Keratin is your best friend for softness, frizz control, and a bouncy, manageable blowout. Nanoplastia is your match if you want a sleeker, straighter aesthetic.",
+          "The lifespan: Both are temporary. How long they last depends heavily on how often you wash your hair, your shampoo choice, and Toronto’s notoriously hard water. We’ll give you a realistic timeline for your specific hair, rather than just throwing out a generic “three to six months” promise.",
+          "The chemistry match: Colour-treated, lightened, or highly textured hair needs a custom approach. At Urban Hair, our consultation factors in everything from your curl pattern to your balayage history to ensure we aren’t pushing your hair past its limits.",
+        ],
+      },
+      {
+        heading: "Questions to Ask Before Booking",
+        paragraphs: [
+          "The formula matters just as much as the name on the salon menu. Before you commit, ask these questions:",
+        ],
+        bullets: [
+          "Am I actually a good candidate right now? Be brutally honest about box dyes, relaxers, perms, or bleaching you did two years ago. Your stylist needs your hair’s full history to keep it safe.",
+          "What will this do to my hair? Bring inspiration photos, but remember that your starting density and curl pattern dictate the finish. Ask exactly how the treatment will change your specific texture and volume.",
+          "What’s actually in the formula? Professional products vary widely. Ask the salon to explain the ingredients, the ventilation process, and any safety steps. If you have a sensitive scalp, speak up before you’re in the chair.",
+          "How do we time this with my colour? Smoothing treatments can shift your hair colour. We’ll map out exactly when to highlight or tint so you don’t compromise your shade.",
+        ],
+      },
+      {
+        heading: "Caring for Your Hair Post-Treatment",
+        paragraphs: [
+          "A premium smoothing treatment isn’t a free pass to ignore hair health. To protect your investment and keep your hair looking fresh:",
+        ],
+        bullets: [
+          "Use the right products: Stick to the exact shampoo and conditioner your stylist recommends. Harsh drugstore shampoos can strip a treatment out in weeks.",
+          "Follow the clock: Don’t wash your hair sooner than your stylist advises.",
+          "Be gentle: Use a wide-tooth comb or a proper detangling brush on wet hair to prevent snapping.",
+          "Protect it: Always apply a heat protectant before blow-drying or flat ironing, and limit unnecessary high-heat styling.",
+          "Keep up with trims: Dust off those worn ends regularly to keep the overall shape polished.",
+        ],
+      },
+      {
+        heading: "",
+        paragraphs: [
+          "A smoothing treatment makes styling easier, but it doesn’t replace hydration and care. For more specific advice, read our guide to caring for every hair texture.",
+          "Chasing hair trends is exhausting; finding a routine that actually works for your lifestyle is the goal. Whether you want to embrace your curls without the frizz or achieve a sleek, low-maintenance blowout, the right smoothing treatment can be a total game-changer. When you’re ready to ditch the daily styling struggle, book a consultation with Urban Hair in Cabbagetown—we’ll help you figure out exactly what your hair needs.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "a-guide-to-caring-for-every-hair-texture",
     title: "A Guide to Caring for Every Hair Texture",
     excerpt: "A thoughtful wash day starts with understanding what your natural texture needs most.",
