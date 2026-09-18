@@ -71,6 +71,7 @@ id = "Gl1CtnUshuOv3QI-9glcf"
 uri = "file://attached_assets/stock_images/salon_hair_styling.jpg"
 type = "image"
 title = "professional hair salon stylist styling client's hair, elegant modern salon, natural light"
+logical_id = "855898ce-6b61-4f8f-a75c-823c8ec715a5"
 
 [[outputs]]
 id = "dSJsepSi-trdVu0c6GKMk"
@@ -78,3 +79,18 @@ uri = "file://urban-hair-cabbagetown-netlify.zip"
 type = "unspecified"
 title = "Urban Hair Cabbagetown — latest Netlify ZIP"
 description = "Verified production package including the blog, SEO updates, XML sitemap, improved robots.txt, Google verification file, latest images, and SPA routing fallback."
+logical_id = "66cc7c09-392f-403a-a726-394f33c64ada"
+
+[[outputs]]
+id = "UyzK3J8_oijj37fj9nLpM"
+uri = "file://Urban-Hair-Cabbagetown-netlify.zip"
+type = "unspecified"
+title = "Urban Hair Cabbagetown — Netlify ZIP"
+description = "Production-ready static site archive for Netlify. Upload this ZIP through Netlify's manual deploy flow; the archive includes the SPA fallback, sitemap, robots.txt, and built assets."
+logical_id = "3d86125b-3f61-49a8-aec5-7f30a9167c8f"
+content_hash = "sha256:826738c6e0073d4fef623fd5c07c7244816269e74ca098681519a8a4ac9462d2"
+size = 4844522
+mtime_ms = 1789773098519
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:9162f93e-76b2-4738-9723-1a5e0da233ca/3d86125b-3f61-49a8-aec5-7f30a9167c8f/7e34a365-558b-409f-b93c-e3cf9a469658"
+storage_version_token = "1789773112857942"
+content_type = "application/octet-stream"
