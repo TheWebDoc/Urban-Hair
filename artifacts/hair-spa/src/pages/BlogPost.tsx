@@ -23,6 +23,7 @@ export default function BlogPost() {
         title={`${post.title} | Urban Hair Cabbagetown`}
         description={post.excerpt}
         path={`/blog/${post.slug}`}
+        blogPost={post}
       />
       <section className="bg-primary text-primary-foreground">
         <div className="container mx-auto max-w-6xl px-6 md:px-12 py-20 md:py-28 grid lg:grid-cols-[1fr_0.9fr] gap-12 items-center">
