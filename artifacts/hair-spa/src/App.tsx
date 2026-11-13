@@ -40,15 +40,15 @@ function RouteSEO() {
 
   const pageMetadata: Record<string, { title: string; description: string }> = {
     "/": {
-      title: "Urban Hair Cabbagetown: Toronto Hair Salon for All Textures",
+      title: "Toronto Hair Salon for All Hair Textures | Urban Hair",
       description: "Urban Hair Cabbagetown is a Toronto hair salon for all textures, offering personalised cuts, styling, colour, balayage, and nourishing treatments.",
     },
     "/services": {
-      title: "Toronto Hair Salon Services | Urban Hair Cabbagetown",
+      title: "Hair Salon Services in Cabbagetown Toronto | Urban Hair",
       description: "Explore haircuts, styling, vegan colour, balayage, treatments, extensions, and curly hair services at Urban Hair Cabbagetown.",
     },
     "/about": {
-      title: "About Urban Hair Cabbagetown | Toronto Hair Salon",
+      title: "About Our Cabbagetown Toronto Hair Salon | Urban Hair",
       description: "Learn about Urban Hair Cabbagetown, a private Toronto salon offering personalised care for every hair texture.",
     },
     "/contact": {
