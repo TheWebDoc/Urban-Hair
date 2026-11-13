@@ -15,10 +15,121 @@ export type BlogPost = {
     heading: string;
     paragraphs?: string[];
     bullets?: string[];
+    numberedList?: string[];
   }[];
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "botox-hair-treatment-toronto",
+    title: "Botox Hair Treatment in Toronto: What to Expect",
+    excerpt: "Learn what a botox hair treatment can—and cannot—do, how it may suit your texture, and what to expect before and after a Toronto salon visit.",
+    date: "November 2026",
+    category: "Treatments",
+    image: treatmentImage,
+    readTime: "6 min read",
+    content: [],
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "If your hair feels dry, rough, dull, or hard to manage, a **botox hair treatment Toronto** clients often ask about may be worth considering. Despite its name, hair botox does not involve injections or medical Botox. It is a salon conditioning and smoothing service intended to help hair look and feel softer, fuller, and more polished. At Urban Hair in Cabbagetown, Toronto, the best place to start is with a consultation that considers your texture, colour history, porosity, routine, and desired finish.",
+          "Hair treatments are not one-size-fits-all. Knowing what hair botox can—and cannot—do can help you choose a service that supports your goals.",
+        ],
+      },
+      {
+        heading: "What Is a Botox Hair Treatment?",
+        paragraphs: [
+          "“Hair botox” is a beauty-industry term, not a single standardized formula. Depending on the product line, a hair botox service may contain conditioning ingredients such as proteins, amino acids, lipids, oils, or moisture-supporting components. Its purpose is generally to temporarily improve the look and feel of stressed or dehydrated hair lengths.",
+          "Many people choose this type of treatment when their hair is:",
+        ],
+        bullets: [
+          "Dry after heat styling, colouring, or environmental exposure",
+          "Frizzy or less reflective than usual",
+          "Harder to detangle or style",
+          "Lacking softness through the mid-lengths and ends",
+          "In need of a smoother-looking finish without necessarily wanting a permanent texture change",
+        ],
+      },
+      {
+        heading: "",
+        paragraphs: [
+          "Results vary based on the product, your hair’s current condition, and your aftercare routine. Before starting, a professional stylist can explain the specific treatment being used and help set realistic expectations.",
+        ],
+      },
+      {
+        heading: "What Results Can You Expect From Hair Botox?",
+        paragraphs: [
+          "A botox hair treatment is often selected for a refreshed, conditioned appearance. After the service, hair may feel softer, look shinier, and be easier to blow-dry or style. For some clients, it may also reduce the appearance of frizz and make the ends look more polished.",
+          "It is important to distinguish a conditioning treatment from a dramatic straightening service. Hair botox may soften the appearance of frizz or make hair feel more manageable, but it is not necessarily intended to straighten curls, coils, or waves. Your natural pattern, density, and texture still matter and should be considered when selecting a service.",
+          "Results are temporary. Their duration can vary according to the formula, washing frequency, water exposure, styling habits, and the condition of the hair before the appointment. Your stylist can recommend a home-care routine to help maintain a healthy-looking finish between visits.",
+        ],
+      },
+      {
+        heading: "Who May Be a Good Candidate?",
+        paragraphs: [
+          "A botox hair treatment in Toronto may appeal to people with many hair types, including straight, wavy, curly, and coily textures. It may be especially suited to someone looking for added softness and manageability while keeping their natural texture visible.",
+          "You may be a good candidate if you want to:",
+        ],
+        bullets: [
+          "Refresh the appearance of dry or overworked hair",
+          "Add a smoother-looking finish before a special event or seasonal change",
+          "Make blow-drying and detangling easier",
+          "Support a consistent at-home moisture routine",
+          "Improve the look of porous or weather-exposed lengths",
+        ],
+      },
+      {
+        heading: "",
+        paragraphs: [
+          "A consultation is especially important if you have recently lightened your hair, use permanent colour, wear extensions, have a sensitive scalp, or have experienced breakage. Your stylist can assess whether treatment is appropriate at this time, whether a trim or restorative plan should come first, and how to approach your hair gently.",
+        ],
+      },
+      {
+        heading: "A Note for Colour-Treated Hair",
+        paragraphs: [
+          "Colour-treated hair often needs a balance of moisture, gentle cleansing, heat protection, and professional maintenance. A treatment may complement that routine, but it should not replace good colour-care habits. If you have highlights, balayage, fashion colour, or a recent colour correction, tell your stylist about your complete service history so they can recommend the right timing and formula.",
+        ],
+      },
+      {
+        heading: "Hair Botox vs. Keratin: What Is the Difference?",
+        paragraphs: [
+          "Hair botox and keratin treatments are often compared because both can leave hair looking smoother and more manageable. However, they are not interchangeable services.",
+          "Hair botox generally focuses on conditioning and improving the cosmetic feel of the hair. It is often chosen by clients who want softness, shine, and a more polished appearance without making straightness the main goal.",
+          "Keratin services are commonly selected for longer-lasting frizz reduction and a smoother, more streamlined styling result. Depending on the formula and application, keratin may have a more noticeable effect on how hair dries and responds to humidity. These services require careful consultation because formulas, aftercare requirements, and suitability can vary.",
+          "The right choice depends on your goals. If you want a moisture-focused refresh and prefer to preserve your natural wave, curl, or coil pattern, hair botox may be worth discussing. If reducing styling time and achieving a sleeker finish are priorities, a keratin-focused option may be more suitable. A Toronto stylist can explain the practical differences for your hair.",
+        ],
+      },
+      {
+        heading: "How to Prepare for Your Appointment",
+        paragraphs: [
+          "Come to your appointment prepared to discuss your hair honestly. Let your stylist know whether you colour, bleach, relax, straighten, wear protective styles, swim regularly, or use hot tools. Mention any concerns about dryness, shedding, breakage, scalp sensitivity, or previous chemical services.",
+          "It also helps to have a clear idea of your desired result. For example, do you want your curls to remain defined but feel softer? Are you hoping for easier blowouts? Is dullness through the ends your main concern? Details like these help your stylist recommend a treatment plan rather than simply choosing a trending service name.",
+          "Do not assume that more treatment is always better. Hair that feels compromised may need a customized combination of trimming, moisture care, reduced heat, and time between chemical services. Healthy-looking results begin with an approach tailored to your hair’s actual condition.",
+        ],
+      },
+      {
+        heading: "Aftercare Tips for Longer-Lasting Results",
+        paragraphs: [
+          "Your home routine after a botox hair treatment can affect how your hair feels and looks in the weeks that follow. Your stylist’s product-specific instructions should always come first, but these general habits may support your results:",
+        ],
+        numberedList: [
+          "**Use salon-recommended cleanser and conditioner.** Choose products suited to your texture and service history rather than selecting based only on fragrance or trends.",
+          "**Be gentle when washing and detangling.** Focus shampoo on the scalp, work conditioner through the lengths, and detangle patiently.",
+          "**Protect hair from high heat.** Apply heat protectant before blow-drying, flat ironing, or curling, and use the lowest effective temperature.",
+          "**Maintain moisture.** A suitable leave-in conditioner or mask can help dry ends feel more comfortable between salon visits.",
+          "**Book trims when needed.** Removing worn or splitting ends helps hair maintain a neater, healthier-looking shape.",
+        ],
+      },
+      {
+        heading: "Find the Right Hair Treatment in Cabbagetown",
+        paragraphs: [
+          "The best treatment is not always the most popular one. It is the one that suits your texture, hair history, maintenance preferences, and styling goals. A professional consultation gives you the opportunity to ask about ingredients, expected results, aftercare, and alternatives such as keratin or nanoplastia.",
+          "If you are considering a **botox hair treatment Toronto** appointment, Urban Hair in Cabbagetown can help you begin with a personalized conversation. Booking a consultation is the most reliable way to determine whether hair botox is the right next step for softer, more manageable, and healthier-looking hair.",
+        ],
+      },
+    ],
+  },
   {
     slug: "hair-colours-highlights-cabbagetown",
     title: "Hair Colours and Highlights in Cabbagetown: How to Choose Your Best Look",

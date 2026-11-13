@@ -3,6 +3,16 @@ import { Link, useRoute } from "wouter";
 import { SEO } from "@/components/SEO";
 import { blogPosts } from "@/data/blogPosts";
 
+function renderInlineFormatting(text: string) {
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={`${index}-${part}`} className="font-medium text-primary">{part.slice(2, -2)}</strong>;
+    }
+
+    return part;
+  });
+}
+
 export default function BlogPost() {
   const [, params] = useRoute("/blog/:slug");
   const post = blogPosts.find((item) => item.slug === params?.slug);
@@ -50,15 +60,20 @@ export default function BlogPost() {
               ? post.sections.map((section, index) => (
                 <section key={`${section.heading}-${index}`}>
                   {section.heading && <h2 className="font-serif text-3xl text-primary mb-5">{section.heading}</h2>}
-                  {section.paragraphs?.map((paragraph) => <p key={paragraph} className="mb-5 last:mb-0">{paragraph}</p>)}
+                  {section.paragraphs?.map((paragraph) => <p key={paragraph} className="mb-5 last:mb-0">{renderInlineFormatting(paragraph)}</p>)}
                   {section.bullets && (
                     <ul className="list-disc pl-6 space-y-3 mt-5">
-                      {section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                      {section.bullets.map((bullet) => <li key={bullet}>{renderInlineFormatting(bullet)}</li>)}
                     </ul>
+                  )}
+                  {section.numberedList && (
+                    <ol className="list-decimal pl-6 space-y-3 mt-5">
+                      {section.numberedList.map((item) => <li key={item}>{renderInlineFormatting(item)}</li>)}
+                    </ol>
                   )}
                 </section>
               ))
-              : post.content.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+              : post.content.map((paragraph) => <p key={paragraph}>{renderInlineFormatting(paragraph)}</p>)}
           </div>
           <div className="mt-16 pt-8 border-t border-border">
             <p className="font-serif text-2xl text-primary mb-4">Ready for personalised advice?</p>
